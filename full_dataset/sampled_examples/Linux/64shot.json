@@ -1,0 +1,64 @@
+{"query": "Detected 731.214 MHz processor.", "answer": "Detected {variables} MHz processor."}
+{"query": "rpc.statd startup succeeded", "answer": "{variables} startup succeeded"}
+{"query": "kernel time sync enabled 0001", "answer": "kernel time sync enabled {variables}"}
+{"query": "zapping low mappings.", "answer": "zapping low mappings."}
+{"query": "FAILED LOGIN 1 FROM (null) FOR , Authentication failure", "answer": "FAILED LOGIN {variables} FROM ({variables}) FOR , Authentication failure"}
+{"query": "SELinux: Initializing.", "answer": "SELinux: Initializing."}
+{"query": "Freeing unused kernel memory: 144k freed", "answer": "Freeing unused kernel memory: {variables} freed"}
+{"query": "selinux_register_security: Registering secondary module capability", "answer": "selinux_register_security: Registering secondary module capability"}
+{"query": "Adding 262072k swap on /dev/hda3. Priority:-1 extents:1", "answer": "Adding {variables} swap on {variables}. Priority:{variables} extents:{variables}"}
+{"query": "kernel.core_uses_pid = 1", "answer": "kernel.core_uses_pid = {variables}"}
+{"query": "rsyncd version 2.6.2 starting, listening on port 873", "answer": "rsyncd version {variables} starting, listening on port {variables}"}
+{"query": "audit(1122475266.4294965305:0): initialized", "answer": "audit({variables}): initialized"}
+{"query": "parport0: irq 7 detected", "answer": "parport0: irq {variables} detected"}
+{"query": "rpc.idmapd startup succeeded", "answer": "{variables} startup succeeded"}
+{"query": "pci_hotplug: PCI Hot Plug PCI Core version: 0.5", "answer": "pci_hotplug: PCI Hot Plug PCI Core version: {variables}"}
+{"query": "You can enable it with acpi=force", "answer": "You can enable it with {variables}"}
+{"query": "Intel machine check architecture supported.", "answer": "Intel machine check architecture supported."}
+{"query": "checking if image is initramfs...it isn't (no cpio magic); looks like an initrd", "answer": "checking if image is initramfs...it isn't (no cpio magic); looks like an initrd"}
+{"query": "RAMDISK: Compressed image found at block 0", "answer": "RAMDISK: Compressed image found at block {variables}"}
+{"query": "PCI: Using configuration type 1", "answer": "PCI: Using configuration type {variables}"}
+{"query": "Checking 'hlt' instruction... OK.", "answer": "Checking {variables} instruction... OK."}
+{"query": "precision = 2.000 usec", "answer": "precision = {variables} usec"}
+{"query": "session closed for user root", "answer": "session closed for user {variables}"}
+{"query": "BIOS-provided physical RAM map:", "answer": "BIOS-provided physical RAM map:"}
+{"query": "EXT3-fs: write access will be enabled during recovery.", "answer": "EXT3-fs: write access will be enabled during recovery."}
+{"query": "hda: max request size: 128KiB", "answer": "hda: max request size: {variables}"}
+{"query": "removing device node '/udev/vcs2'", "answer": "removing device node {variables}"}
+{"query": "Starting pcmcia: succeeded", "answer": "Starting pcmcia: succeeded"}
+{"query": "synchronized to LOCAL(0), stratum=10", "answer": "synchronized to LOCAL({variables}), stratum={variables}"}
+{"query": "There is already a security framework initialized, register_security failed.", "answer": "There is already a security framework initialized, register_security failed."}
+{"query": "Connecting at fd 6", "answer": "Connecting at fd {variables}"}
+{"query": "creating device node '/udev/vcsa3'", "answer": "creating device node {variables}"}
+{"query": "imps2: Auto-detected intellimouse PS/2", "answer": "imps2: Auto-detected intellimouse PS/2"}
+{"query": "isapnp: Scanning for PnP cards...", "answer": "isapnp: Scanning for PnP cards..."}
+{"query": "Floppy drive(s): fd0 is 1.44M", "answer": "Floppy drive(s): {variables} is {variables}"}
+{"query": "ACPI disabled because your bios is from 2000 and too old", "answer": "ACPI disabled because your bios is from {variables} and too old"}
+{"query": "Started working: 30 available services", "answer": "Started working: {variables} available services"}
+{"query": "uhci_hcd 0000:00:1f.2: irq 11, io base 0000ff80", "answer": "uhci_hcd {variables}: irq {variables}, io base {variables}"}
+{"query": "VFS: Mounted root (ext2 filesystem).", "answer": "VFS: Mounted root (ext2 filesystem)."}
+{"query": "microcode: No suitable data for cpu 0", "answer": "microcode: No suitable data for cpu {variables}"}
+{"query": "Enabling fast FPU save and restore... done.", "answer": "Enabling fast FPU save and restore... done."}
+{"query": "couldn't add command channel 127.0.0.1#953: not found", "answer": "couldn't add command channel {variables} not found"}
+{"query": "Dentry cache hash table entries: 16384 (order: 4, 65536 bytes)", "answer": "Dentry cache hash table entries: {variables} (order: {variables}, {variables} bytes)"}
+{"query": "Security Scaffold v1.0.0 initialized", "answer": "Security Scaffold {variables} initialized"}
+{"query": "xinetd startup succeeded", "answer": "{variables} startup succeeded"}
+{"query": "sm-client startup succeeded", "answer": "{variables} startup succeeded"}
+{"query": "Bluetooth: L2CAP ver 2.1", "answer": "Bluetooth: {variables} ver {variables}"}
+{"query": "*** info [client.c(275)]:", "answer": "*** info [client.c({variables})]:"}
+{"query": "NET-SNMP version 5.1.1", "answer": "NET-SNMP version {variables}"}
+{"query": "DMI 2.3 present.", "answer": "DMI {variables} present."}
+{"query": "succeeded", "answer": "succeeded"}
+{"query": "ACPI: Interpreter disabled.", "answer": "ACPI: Interpreter disabled."}
+{"query": "Linux agpgart interface v0.100 (c) Dave Jones", "answer": "Linux agpgart interface {variables} (c) Dave Jones"}
+{"query": "EXT3-fs: mounted filesystem with ordered data mode.", "answer": "EXT3-fs: mounted filesystem with ordered data mode."}
+{"query": "messagebus startup succeeded", "answer": "{variables} startup succeeded"}
+{"query": "mice: PS/2 mouse device common for all mice", "answer": "mice: {variables} mouse device common for all mice"}
+{"query": "TCP: Hash tables configured (established 8192 bind 16384)", "answer": "TCP: Hash tables configured (established {variables} bind {variables})"}
+{"query": "Configuration file /etc/smartd.conf parsed.", "answer": "Configuration file {variables} parsed."}
+{"query": "restart.", "answer": "restart."}
+{"query": "Mount-cache hash table entries: 512 (order: 0, 4096 bytes)", "answer": "Mount-cache hash table entries: {variables} (order: {variables}, {variables} bytes)"}
+{"query": "Bringing up loopback interface: succeeded", "answer": "Bringing up loopback interface: succeeded"}
+{"query": "uhci_hcd 0000:00:1f.2: UHCI Host Controller", "answer": "uhci_hcd {variables}: UHCI Host Controller"}
+{"query": "starting BIND 9.2.3 -u named -t /var/named/chroot", "answer": "starting BIND {variables} -u {variables} -t {variables}"}
+{"query": "connection from 220.94.205.45 () at Sun Jul 10 13:17:22 2005", "answer": "connection from {variables} ({variables}) at {variables}"}

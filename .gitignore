@@ -1,0 +1,42 @@
+# Local environment and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Python caches and virtual environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+
+# Editors and local agent state
+.vscode/
+.idea/
+.agents/
+.codex/
+.DS_Store
+
+# Runtime and generated files
+*.out
+*.pid
+*.tmp
+*.pkl
+temp/*
+!temp/.gitkeep
+result/*
+!result/.gitkeep
+!result/20260906_200634_14datasets/
+!result/20260906_200634_14datasets/summary_\[otc=False,complex=0,frequent=0\].csv
+!result/summary_metrics/
+!result/summary_metrics/KnowledgeLog_full_complex=0_frequent=0_gpt-3.5-turbo.csv
+
+# Local research material
+gap_analysis/
+others/
+历史问题/

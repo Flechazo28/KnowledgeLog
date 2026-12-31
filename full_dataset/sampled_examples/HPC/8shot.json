@@ -1,0 +1,8 @@
+{"query": "running", "answer": "running"}
+{"query": "Failed subcommands 3825\\ 3845\\ 3846", "answer": "Failed subcommands {variables}"}
+{"query": "haltcluster (command 2377)", "answer": "haltcluster (command {variables})"}
+{"query": "not responding", "answer": "not responding"}
+{"query": "Link ok", "answer": "Link ok"}
+{"query": "closing", "answer": "closing"}
+{"query": "Link in reset", "answer": "Link in reset"}
+{"query": "Targeting domains:node-D7 and nodes:node-254", "answer": "Targeting domains:{variables} and nodes:{variables}"}

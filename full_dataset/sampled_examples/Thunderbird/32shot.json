@@ -1,0 +1,32 @@
+{"query": "bindcache: failed init IPS: 0x5 (Out of memory)", "answer": "bindcache: failed init IPS: {variables} (Out of memory)"}
+{"query": "Unable to monitor any SMART enabled devices. Try debug (-d) option. Exiting...", "answer": "Unable to monitor any SMART enabled devices. Try debug (-d) option. Exiting..."}
+{"query": "Setting APIC routing to flat", "answer": "Setting APIC routing to flat"}
+{"query": "session opened for user root by (uid=0)", "answer": "session opened for user {variables} by {variables}(uid={variables})"}
+{"query": "ext3_orphan_cleanup: deleting unreferenced inode 309488", "answer": "ext3_orphan_cleanup: deleting unreferenced inode {variables}"}
+{"query": "protections[]: 0 0 0", "answer": "protections[]: {variables}"}
+{"query": "warning: many lost ticks.", "answer": "warning: many lost ticks."}
+{"query": "Subsystem revision 20040816", "answer": "Subsystem revision {variables}"}
+{"query": "activating NMI Watchdog ... done.", "answer": "activating NMI Watchdog ... done."}
+{"query": "ehci_hcd 0000:00:1d.7: new USB bus registered, assigned bus number 1", "answer": "ehci_hcd {variables}: new USB bus registered, assigned bus number {variables}"}
+{"query": "klogd shutdown succeeded", "answer": "{variables} shutdown succeeded"}
+{"query": "Kickstart Install: CAP tarball", "answer": "Kickstart Install: {variables}"}
+{"query": "jAAB2403021621: 3: fl=0x2, mode=140777: SOCK localhost->[[UNIX: /dev/log]]", "answer": "{variables}: {variables}: fl={variables}, mode={variables}: SOCK localhost->[[UNIX: {variables}]]"}
+{"query": "Device: /dev/sda, opened", "answer": "Device: {variables}, opened"}
+{"query": "THH(2): [XHH_qpm_process_local_mad]: ERROR on port 1: 259", "answer": "THH({variables}): [XHH_qpm_process_local_mad]: ERROR on port {variables}: {variables}"}
+{"query": "floppy0: no floppy controllers found", "answer": "{variables}: no floppy controllers found"}
+{"query": "[ib_sm_sweep.c:433]: IB node 0x0005AD0000041950 port 1 had discovery timeout", "answer": "[{variables}]: IB node {variables} port {variables} had discovery timeout"}
+{"query": "dcsnmp32d shutdown succeeded", "answer": "{variables} shutdown succeeded"}
+{"query": "No mptable found.", "answer": "No mptable found."}
+{"query": "Swap cache: add 6947, delete 6534, find 1399/1707, race 0+0", "answer": "Swap cache: add {variables}, delete {variables}, find {variables}, race {variables}"}
+{"query": "STATS: dropped 0", "answer": "STATS: dropped {variables}"}
+{"query": "EXT3-fs: write access #15# be enabled during recovery.", "answer": "EXT3-fs: write access {variables} be enabled during recovery."}
+{"query": "Detected 12.470 MHz APIC timer.", "answer": "Detected {variables} MHz APIC timer."}
+{"query": "[ib_sm_bringup.c:450]: Active state mismatch GUID=f07d020000ad0500, port=18, state 1, GUID=e469040000ad0500, port=1, state 4", "answer": "[{variables}]: Active state mismatch GUID={variables}, port={variables}, state {variables}, GUID={variables}, port={variables}, state {variables}"}
+{"query": "dhcpd startup succeeded", "answer": "{variables} startup succeeded"}
+{"query": "using 10.100.158.1:1, 0x23a1 (pan_sock: timeout)", "answer": "using {variables}, {variables} (pan_sock: timeout)"}
+{"query": "ACPI: PM-Timer IO Port: 0x808", "answer": "ACPI: PM-Timer IO Port: {variables}"}
+{"query": "(root) CMD (/home/#57#/GetProcs.sh b)", "answer": "({variables}) CMD ({variables})"}
+{"query": "Security Scaffold v1.0.0 initialized", "answer": "Security Scaffold {variables} initialized"}
+{"query": "gmetad shutdown succeeded", "answer": "{variables} shutdown succeeded"}
+{"query": "Physical Processor ID: 0", "answer": "Physical Processor ID: {variables}"}
+{"query": "Using configuration type 1", "answer": "Using configuration type {variables}"}

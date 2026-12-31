@@ -1,0 +1,64 @@
+{"query": "[21:14:16.848] <<<< Boss >>>> figPlaybackBossPrerollCompleted: unexpected preroll-complete notification", "answer": "[{variables}] <<<< Boss >>>> figPlaybackBossPrerollCompleted: unexpected preroll-complete notification"}
+{"query": "Sandbox: com.apple.WebKit(9854) deny(1) file-read-data /private/etc/hosts", "answer": "Sandbox: com.apple.WebKit({variables}) deny({variables}) file-read-data {variables}"}
+{"query": "Unrecognized attribute value: t:AbchPersonItemType", "answer": "Unrecognized attribute value: {variables}"}
+{"query": "**** [IOBluetoothFamily][ProcessBluetoothTransportShowsUpActionWL] -- Connected to the transport successfully -- 0x5fd0 -- 0x9a00 -- 0x3800 ****", "answer": "**** [IOBluetoothFamily][ProcessBluetoothTransportShowsUpActionWL] -- Connected to the transport successfully -- {variables} -- {variables} -- {variables} ****"}
+{"query": "CCFile::captureLog Received Capture notice id: 1498924856.421273, reason = AssocFail:sts:5_rsn:0", "answer": "CCFile::captureLog Received Capture notice id: {variables}, reason = {variables}"}
+{"query": "Stream 0x7f8ca6104030 is sending an event before being opened", "answer": "Stream {variables} is sending an event before being opened"}
+{"query": "Wake reason: ARPT (Network)", "answer": "Wake reason: {variables}"}
+{"query": "AppleCamIn::handleWakeEvent_gated", "answer": "AppleCamIn::handleWakeEvent_gated"}
+{"query": "***** Received request to scan at 30ms/60ms *****", "answer": "***** Received request to scan at {variables} *****"}
+{"query": "DHCP en0: INIT-REBOOT transmit failed", "answer": "DHCP {variables}: INIT-REBOOT transmit failed"}
+{"query": "en0: Supported channels 1 2 3 4 5 6 7 8 9 10 11 12 13 36 40 44 48 52 56 60 64 100 104 108 112 116 120 124 128 132 136 140 144 149 153 157 161 165", "answer": "{variables}: Supported channels {variables}"}
+{"query": "CFPasteboardBeginGenerationReturn CFPasteboardBeginGeneration(CFPasteboardRef) : Lock timeout", "answer": "CFPasteboardBeginGenerationReturn CFPasteboardBeginGeneration({variables}) : Lock timeout"}
+{"query": "tcp_connection_tls_session_error_callback_imp 1980 __tcp_connection_tls_session_callback_write_block_invoke.434 error 22", "answer": "tcp_connection_tls_session_error_callback_imp {variables} {variables} error {variables}"}
+{"query": "CGSConnectionByID: 0 is not a valid connection ID.", "answer": "CGSConnectionByID: {variables} is not a valid connection ID."}
+{"query": "en0: channel changed to 1", "answer": "{variables}: channel changed to {variables}"}
+{"query": "ARPT: 626231.986401: AQM agg params 0xfc0 maxlen hi/lo 0x0 0xffff minlen 0x0 adjlen 0x0", "answer": "ARPT: {variables}: AQM agg params {variables} maxlen hi/lo {variables} minlen {variables} adjlen {variables}"}
+{"query": "[HID] [ATC] AppleDeviceManagementHIDEventService::processWakeReason Wake reason: Host (0x01)", "answer": "[HID] [ATC] AppleDeviceManagementHIDEventService::processWakeReason Wake reason: Host ({variables})"}
+{"query": "Running daily periodic task.", "answer": "Running daily periodic task."}
+{"query": "Sandbox: SpotlightNetHelp(352) deny(1) ipc-posix-shm-read-data CFPBS:186A7:", "answer": "Sandbox: SpotlightNetHelp({variables}) deny({variables}) ipc-posix-shm-read-data {variables}"}
+{"query": "[17:00:08.046] fragManifold_PushBytes signalled err=-16046 (kFigManifoldError_UnexpectedInitData) (Second 'ftyp' atom encountered) at /Library/Caches/com.apple.xbs/Sources/CoreMedia/CoreMedia-1731.15.207/Prototypes/FormatHandlers/Movie/FigMovieFragmentManifold.c line 1680", "answer": "[{variables}] fragManifold_PushBytes signalled err={variables} ({variables}) (Second 'ftyp' atom encountered) at {variables} line {variables}"}
+{"query": "[CardDAVPlugin-ERROR] -getHomeInfo:[_controller containersAtURLs:{(", "answer": "[CardDAVPlugin-ERROR] -getHomeInfo:[_controller containersAtURLs:{("}
+{"query": "2017-07-02 20:50:47.638 GoogleSoftwareUpdateAgent[32775/0x7000002a0000] [lvl=2] -[KSUpdateCheckAction(PrivateMethods) finishAction] KSUpdateCheckAction found updates: {( )}", "answer": "{variables} {variables} GoogleSoftwareUpdateAgent[{variables}] [lvl={variables}] -[KSUpdateCheckAction(PrivateMethods) finishAction] KSUpdateCheckAction found updates: {( )}"}
+{"query": "efi pagecount 72", "answer": "efi pagecount {variables}"}
+{"query": "did discard act 195633 inact 470831 purgeable 475892 spec 19314 cleaned 0", "answer": "did discard act {variables} inact {variables} purgeable {variables} spec {variables} cleaned {variables}"}
+{"query": "[HID] [MT] AppleMultitouchDevice::start entered", "answer": "[HID] [MT] AppleMultitouchDevice::start entered"}
+{"query": "handle_will_sleep_auth_and_shield_windows: Deferring.", "answer": "handle_will_sleep_auth_and_shield_windows: Deferring."}
+{"query": "NSURLSession/NSURLConnection HTTP load failed (kCFStreamErrorDomainSSL, -9806)", "answer": "NSURLSession/NSURLConnection HTTP load failed (kCFStreamErrorDomainSSL, {variables})"}
+{"query": "-[NETAWDManager reportStats:metricID:] AWDServerConnection newMetricContainerWithIdentifier failed for metric 2686985, server 0x7faf937117d0, not reporting:", "answer": "-[NETAWDManager reportStats:metricID:] AWDServerConnection newMetricContainerWithIdentifier failed for metric {variables}, server {variables}, not reporting:"}
+{"query": "enabling pid=30298 for plug-in com.apple.ncplugin.WorldClock(1.0) 59326D85-2EF3-4F92-97C5-879AD11059DC /System/Library/Frameworks/NotificationCenter.framework/PlugIns/com.apple.ncplugin.WorldClock.appex", "answer": "enabling pid={variables} for plug-in {variables}"}
+{"query": "Setting BTCoex Config: enable_2G:1, profile_2g:0, enable_5G:1, profile_5G:0", "answer": "Setting BTCoex Config: enable_2G:{variables}, profile_2g:{variables}, enable_5G:{variables}, profile_5G:{variables}"}
+{"query": "hibernate_rebuild started", "answer": "hibernate_rebuild started"}
+{"query": "AppleActuatorHIDEventDriver: message service is terminated", "answer": "{variables}: message service is terminated"}
+{"query": "Unable to start NetBIOS name service:", "answer": "Unable to start NetBIOS name service:"}
+{"query": "<IMMacNotificationCenterManager: 0x7ff1b2d17980>: NC Disabled: NO", "answer": "<IMMacNotificationCenterManager: {variables}: NC Disabled: {variables}"}
+{"query": "dnssd_clientstub ConnectToServer: connect() failed path:/var/run/mDNSResponder Socket:4 Err:-1 Errno:1 Operation not permitted", "answer": "dnssd_clientstub ConnectToServer: connect() failed path:{variables} Socket:{variables} Err:{variables} Errno:{variables} Operation not permitted"}
+{"query": "-[NetworkAnalyticsEngine _writeJournalRecord:fromCellFingerprint:key:atLOI:ofKind:lqm:isFaulty:] Hashing of the primary key failed. Dropping the journal record.", "answer": "-[NetworkAnalyticsEngine _writeJournalRecord:fromCellFingerprint:key:atLOI:ofKind:lqm:isFaulty:] Hashing of the primary key failed. Dropping the journal record."}
+{"query": "network changed: DNS* Proxy", "answer": "network changed: DNS* {variables}"}
+{"query": "Wake reason: EC.SleepTimer (SleepTimer)", "answer": "Wake reason: {variables}"}
+{"query": "2017-07-02 20:50:48.615 GoogleSoftwareUpdateAgent[32775/0x7000002a0000] [lvl=2] -[KSOutOfProcessFetcher(PrivateMethods) helperErrorAvailable:] KSOutOfProcessFetcher helper tool raw STDERR:", "answer": "{variables} {variables} GoogleSoftwareUpdateAgent[{variables}] [lvl={variables}] -[KSOutOfProcessFetcher(PrivateMethods) helperErrorAvailable:] KSOutOfProcessFetcher helper tool raw STDERR:"}
+{"query": "[CardDAVPlugin-ERROR] Exception caught while running sync with server: Error Domain=CoreDAVErrorDomain Code=1 \"(null)\"", "answer": "[CardDAVPlugin-ERROR] Exception caught while running sync with server: Error Domain={variables} Code={variables} \"({variables})\""}
+{"query": "__42-[NETClientConnection evaluateCrazyIvan46]_block_invoke CI46 - Hit by torpedo! QQ.10018 tc18886 119.81.102.227:80", "answer": "{variables}[NETClientConnection evaluateCrazyIvan46]_block_invoke {variables} - Hit by torpedo! {variables} {variables} {variables}"}
+{"query": "Failed to start a scan - central is not powered on: 0", "answer": "Failed to {variables} a scan - central is not powered on: {variables}"}
+{"query": "-> DNSServiceGetAddrInfo 0x4000D000 0 v4v6 gmail-imap.l.google.com. PID[11203]()", "answer": "-> DNSServiceGetAddrInfo {variables} v4v6 {variables}. PID[{variables}]()"}
+{"query": "2017-07-01 19:46:26.463 GoogleSoftwareUpdateAgent[31702/0x7000002a0000] [lvl=2] -[KSAgentApp(KeystoneDelegate) updateEngineFinishedWithErrors:] Keystone finished: errors=0", "answer": "{variables} {variables} GoogleSoftwareUpdateAgent[{variables}] [lvl={variables}] -[KSAgentApp(KeystoneDelegate) updateEngineFinishedWithErrors:] Keystone finished: errors={variables}"}
+{"query": "ERROR | -[LWBuiltInScreenLockAuthLion closeAuthAndReset:] | Attempted to remove an observer when not observing", "answer": "ERROR | -[LWBuiltInScreenLockAuthLion {variables} | Attempted to remove an observer when not observing"}
+{"query": "AppleActuatorDevice::stop Entered", "answer": "AppleActuatorDevice::{variables} Entered"}
+{"query": "DB Error: 1 \"no such table: tb_c2cMsg_2909288299\"", "answer": "DB Error: {variables} \"no such table: {variables}\""}
+{"query": "[09:36:24.395] <<<< CRABS >>>> crabsFlumeHostAvailable: [0x7f961cf08cf0] Byte flume reports host available again.", "answer": "[{variables}] <<<< CRABS >>>> crabsFlumeHostAvailable: {variables} Byte flume reports host available again."}
+{"query": "handle_will_sleep_auth_and_shield_windows: err 0x0", "answer": "handle_will_sleep_auth_and_shield_windows: err {variables}"}
+{"query": "2017-07-02 20:50:48.621 GoogleSoftwareUpdateAgent[32775/0x7000002a0000] [lvl=2] -[KSPrefetchAction performAction] KSPrefetchAction no updates to prefetch.", "answer": "{variables} {variables} GoogleSoftwareUpdateAgent[{variables}] [lvl={variables}] -[KSPrefetchAction performAction] KSPrefetchAction no updates to prefetch."}
+{"query": "Wake reason: ?", "answer": "Wake reason: {variables}"}
+{"query": "22:30:14.416 : Discoverable mode changed to Contacts Only", "answer": "{variables} : Discoverable mode changed to Contacts Only"}
+{"query": "ARPT: 671684.551169: wl0: leaveModulePoweredForOffloads: Wi-Fi will stay on.", "answer": "ARPT: {variables}: {variables}: leaveModulePoweredForOffloads: Wi-Fi will stay on."}
+{"query": "ASSERTION FAILED: dvcAddrRef != ((void *)0) -[DriverServices getDeviceAddress:] line: 2789", "answer": "ASSERTION FAILED: dvcAddrRef != {variables} -[DriverServices getDeviceAddress:] line: {variables}"}
+{"query": "############################## _getSysMsgList", "answer": "############################## _getSysMsgList"}
+{"query": "[17:13:22.455] <<<< IQ-CA >>>> piqca_setUsePreQueue: (0x7f9241370200) rejecting report of layer being serviced - IQ has not yet begun to update", "answer": "[{variables}] <<<< IQ-CA >>>> piqca_setUsePreQueue: {variables} rejecting report of layer being serviced - IQ has not yet begun to update"}
+{"query": "Wake reason: EC.PME (User)", "answer": "Wake reason: {variables}"}
+{"query": "IOPolledFilePollersOpen(0) 6 ms", "answer": "IOPolledFilePollersOpen({variables}) {variables} ms"}
+{"query": "2017-07-02 15:46:40.450 GoogleSoftwareUpdateAgent[32432/0x7000002a0000] [lvl=2] -[KSCheckAction performAction] KSCheckAction checking 1 ticket(s).", "answer": "{variables} {variables} GoogleSoftwareUpdateAgent[{variables}] [lvl={variables}] -[KSCheckAction performAction] KSCheckAction checking {variables} ticket(s)."}
+{"query": "AirPort: Link Up on en0", "answer": "AirPort: Link Up on {variables}"}
+{"query": "[Accounts] Current connection, <NSXPCConnection: 0x7fda727081a0> connection from pid 12456, doesn't have account access.", "answer": "[Accounts] Current connection, <NSXPCConnection: {variables} connection from pid {variables}, doesn't have account access."}
+{"query": "**** [BroadcomBluetoothHostControllerUSBTransport][start] -- Completed (matched on Device) -- 0x7000 ****", "answer": "**** [BroadcomBluetoothHostControllerUSBTransport][start] -- Completed (matched on Device) -- {variables} ****"}
+{"query": "2017-07-01 19:46:27.458 ksfetch[31704/0x7fff79824000] [lvl=2] main() ksfetch done fetching.", "answer": "{variables} {variables} ksfetch[{variables}] [lvl={variables}] main() ksfetch done fetching."}
+{"query": "AppleThunderboltNHIType2::waitForOk2Go2Sx - intel_rp = 1 dlla_reporting_supported = 0", "answer": "AppleThunderboltNHIType2::waitForOk2Go2Sx - intel_rp = {variables} dlla_reporting_supported = {variables}"}

@@ -1,0 +1,16 @@
+{"query": "binding to port 0.0.0.0/0.0.0.0:2181", "answer": "binding to port {variables}"}
+{"query": "Server environment:os.arch=amd64", "answer": "Server environment:os.arch={variables}"}
+{"query": "My election bind port: 0.0.0.0/0.0.0.0:3888", "answer": "My election bind port: {variables}"}
+{"query": "Server environment:user.home=/var/lib/zookeeper", "answer": "Server environment:user.home={variables}"}
+{"query": "Server environment:zookeeper.version=3.4.5--1, built on 06/10/2013 17:26 GMT", "answer": "Server environment:zookeeper.version={variables}, built on {variables} GMT"}
+{"query": "Cannot open channel to 2 at election address /10.10.34.12:3888", "answer": "Cannot open channel to {variables} at election address {variables}"}
+{"query": "Server environment:os.version=3.16.0-30-generic", "answer": "Server environment:os.version={variables}"}
+{"query": "Server environment:java.vendor=Oracle Corporation", "answer": "Server environment:java.vendor={variables}"}
+{"query": "Received connection request /10.10.34.13:60783", "answer": "Received connection request {variables}"}
+{"query": "Purge task is not scheduled.", "answer": "Purge task is not scheduled."}
+{"query": "Interrupting SendWorker", "answer": "Interrupting SendWorker"}
+{"query": "Server environment:java.version=1.7.0_79", "answer": "Server environment:java.version={variables}"}
+{"query": "minSessionTimeout set to -1", "answer": "minSessionTimeout set to {variables}"}
+{"query": "LOOKING", "answer": "LOOKING"}
+{"query": "Connection broken for id 188978561024, my id = 1, error =", "answer": "Connection broken for id {variables}, my id = {variables}, error ={variables}"}
+{"query": "Created server with tickTime 2000 minSessionTimeout 4000 maxSessionTimeout 40000 datadir /var/lib/zookeeper/version-2 snapdir /var/lib/zookeeper/version-2", "answer": "Created server with tickTime {variables} minSessionTimeout {variables} maxSessionTimeout {variables} datadir {variables} snapdir {variables}"}

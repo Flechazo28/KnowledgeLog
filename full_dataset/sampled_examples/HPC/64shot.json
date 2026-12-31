@@ -1,0 +1,64 @@
+{"query": "ClusterFileSystem: ServerFileSystem domain root24_domain is no longer served by node node-128", "answer": "ClusterFileSystem: ServerFileSystem domain {variables} is no longer served by node {variables}"}
+{"query": "ClusterFileSystem: There is no server for ServerFileSystem domain storage1223", "answer": "ClusterFileSystem: There is no server for ServerFileSystem domain {variables}"}
+{"query": "running", "answer": "running"}
+{"query": "running", "answer": "running"}
+{"query": "active", "answer": "active"}
+{"query": "active", "answer": "active"}
+{"query": "PSU status ( off on )", "answer": "PSU status ({variables} {variables})"}
+{"query": "PSU status ( on off )", "answer": "PSU status ({variables} {variables})"}
+{"query": "risBoot (command 1904)", "answer": "risBoot (command {variables})"}
+{"query": "risBoot (command 1904)", "answer": "risBoot (command {variables})"}
+{"query": "Command has been aborted", "answer": "Command has been aborted"}
+{"query": "Command has been aborted", "answer": "Command has been aborted"}
+{"query": "boot (command 2468)", "answer": "boot (command {variables})"}
+{"query": "boot (command 1915)", "answer": "boot (command {variables})"}
+{"query": "update received", "answer": "update received"}
+{"query": "update received", "answer": "update received"}
+{"query": "Link in reset", "answer": "Link in reset"}
+{"query": "Link in reset", "answer": "Link in reset"}
+{"query": "ServerFileSystem: ServerFileSystem domain root7_local is full", "answer": "ServerFileSystem: ServerFileSystem domain {variables} is full"}
+{"query": "ServerFileSystem: ServerFileSystem domain storage241 is full", "answer": "ServerFileSystem: ServerFileSystem domain {variables} is full"}
+{"query": "Command Failed on: node-238\\ node-253\\ node-255", "answer": "Command Failed on: {variables}"}
+{"query": "Command Failed on: node-26", "answer": "Command Failed on: {variables}"}
+{"query": "Fan speeds ( 3552 3534 3375 **** 3515 3479 )", "answer": "Fan speeds ( {variables} )"}
+{"query": "Fan speeds ( 3552 3534 3375 **** 3515 3479 )", "answer": "Fan speeds ( {variables} )"}
+{"query": "bootGenvmunix (command 1900)", "answer": "bootGenvmunix (command {variables})"}
+{"query": "bootGenvmunix (command 1905)", "answer": "bootGenvmunix (command {variables})"}
+{"query": "NIFF: node node-111 detected a failed network connection on network 5.5.224.0 via interface alt0", "answer": "NIFF: node {variables} detected a failed network connection on network {variables} via interface {variables}"}
+{"query": "NIFF: node node-175 detected a failed network connection on network 5.5.226.0 via interface alt0", "answer": "NIFF: node {variables} detected a failed network connection on network {variables} via interface {variables}"}
+{"query": "configured out", "answer": "configured out"}
+{"query": "configured out", "answer": "configured out"}
+{"query": "1 failed to configure resourcemgmt subsystem err = 10", "answer": "{variables} failed to configure resourcemgmt subsystem err = {variables}"}
+{"query": "1 failed to configure resourcemgmt subsystem err = 10", "answer": "{variables} failed to configure resourcemgmt subsystem err = {variables}"}
+{"query": "responding", "answer": "responding"}
+{"query": "responding", "answer": "responding"}
+{"query": "starting", "answer": "starting"}
+{"query": "starting", "answer": "starting"}
+{"query": "clusterAddMember (command 1905)", "answer": "clusterAddMember (command {variables})"}
+{"query": "clusterAddMember (command 1904)", "answer": "clusterAddMember (command {variables})"}
+{"query": "Temperature (41C) exceeds warning threshold", "answer": "Temperature {variables} exceeds warning threshold"}
+{"query": "Temperature (43C) exceeds warning threshold", "answer": "Temperature {variables} exceeds warning threshold"}
+{"query": "not responding", "answer": "not responding"}
+{"query": "not responding", "answer": "not responding"}
+{"query": "blocked", "answer": "blocked"}
+{"query": "Targeting domains:node-D4 and nodes:node-[128-159] child of command 2428", "answer": "Targeting domains:{variables} and nodes:{variables}"}
+{"query": "ambient=47 threshold exceeded", "answer": "ambient={variables}"}
+{"query": "haltcluster (command 2120)", "answer": "haltcluster (command {variables})"}
+{"query": "member_delete (command 2926)", "answer": "member_delete (command {variables})"}
+{"query": "power/control ok", "answer": "power/control ok"}
+{"query": "Link error on broadcast tree Interconnect-1T00:00:4:2", "answer": "Link error on broadcast tree {variables}"}
+{"query": "Link error", "answer": "Link error"}
+{"query": "fan failure\\ ambient=26", "answer": "fan failure\\ ambient={variables}"}
+{"query": "Fan speeds ( 3552 3534 3375 4354 3515 3479 )", "answer": "Fan speeds ( {variables} )"}
+{"query": "halt (command 2768)", "answer": "halt (command {variables})"}
+{"query": "ServerFileSystem: An ServerFileSystem domain panic has occurred on storage721", "answer": "ServerFileSystem: An ServerFileSystem domain panic has occurred on {variables}"}
+{"query": "Failed subcommands 3923\\ 3939\\ 3942", "answer": "Failed subcommands {variables}"}
+{"query": "Targeting domains:node-D4 and nodes:node-133", "answer": "Targeting domains:{variables} and nodes:{variables}"}
+{"query": "psu failure\\ ambient=28", "answer": "psu failure\\ ambient={variables}"}
+{"query": "power/control problem", "answer": "power/control problem"}
+{"query": "wait (command 2817)", "answer": "wait (command {variables})"}
+{"query": "inconsistent nodesets node-191 0x1fffffe1e <ok> node-160 0x1fffffffe <ok> node-161 0x1fffffffe <ok> node-162 0x1fffffffe <ok>", "answer": "inconsistent nodesets {variables} {variables} <ok> {variables} {variables} <ok>"}
+{"query": "Link ok", "answer": "Link ok"}
+{"query": "Command has completed successfully", "answer": "Command has completed successfully"}
+{"query": "no recent update", "answer": "no recent update"}
+{"query": "closing", "answer": "closing"}

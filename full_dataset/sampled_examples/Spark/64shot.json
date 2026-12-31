@@ -1,0 +1,64 @@
+{"query": "Prepared Local resources Map(__spark__.jar -> resource { scheme: \"hdfs\" host: \"10.10.34.11\" port: 9000 file: \"/user/curi/.sparkStaging/application_1485248649253_0001/spark-assembly-1.6.0-hadoop2.2.0.jar\" } size: 109525492 timestamp: 1485248869215 type: FILE visibility: PRIVATE, pyspark.zip -> resource { scheme: \"hdfs\" host: \"10.10.34.11\" port: 9000 file: \"/user/curi/.sparkStaging/application_1485248649253_0001/pyspark.zip\" } size: 355358 timestamp: 1485248869287 type: FILE visibility: PRIVATE, py4j-0.9-src.zip -> resource { scheme: \"hdfs\" host: \"10.10.34.11\" port: 9000 file: \"/user/curi/.sparkStaging/application_1485248649253_0001/py4j-0.9-src.zip\" } size: 44846 timestamp: 1485248869304 type: FILE visibility: PRIVATE)", "answer": "Prepared Local resources Map(__spark__.jar -> resource { scheme: {variables} host: {variables} port: {variables} file: {variables} } size: {variables} timestamp: {variables} type: {variables} visibility: {variables}, pyspark.zip -> resource { scheme: {variables} host: {variables} port: {variables} file: {variables} } size: {variables} timestamp: {variables} type: {variables} visibility: {variables}, py4j-{variables}-src.zip -> resource { scheme: {variables} host: {variables} port: {variables} file: {variables} } size: {variables} timestamp: {variables} type: {variables} visibility: {variables})"}
+{"query": "Found block rdd_1937_17 locally", "answer": "Found block {variables} locally"}
+{"query": "ensureFreeSpace(338816) called with curMem=22983, maxMem=556038881", "answer": "ensureFreeSpace({variables}) called with curMem={variables}, maxMem={variables}"}
+{"query": "Still have 1 requests outstanding when connection from mesos-slave-11/10.10.34.21:32833 is closed", "answer": "Still have {variables} requests outstanding when connection from {variables} is closed"}
+{"query": "Ignored failure: java.io.IOException: Connection from mesos-master-1/10.10.34.11:34641 closed", "answer": "Ignored failure: java.io.IOException: Connection from {variables} closed"}
+{"query": "Told to re-register on heartbeat", "answer": "Told to re-register on heartbeat"}
+{"query": "Adding filter: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter", "answer": "Adding filter: {variables}"}
+{"query": "BlockManagerMaster stopped", "answer": "BlockManagerMaster stopped"}
+{"query": "Server created on 41427", "answer": "Server created on {variables}"}
+{"query": "Started reading broadcast variable 259", "answer": "Started reading broadcast variable {variables}"}
+{"query": "Marking ResultStage 5 (collect at pnmf4.py:377) as failed due to a fetch failure from ShuffleMapStage 4 (reduceByKey at pnmf4.py:371)", "answer": "Marking ResultStage {variables} (collect at {variables}) as failed due to a fetch failure from ShuffleMapStage {variables} ({variables} at {variables})"}
+{"query": "Submitting ResultStage 2 (PythonRDD[5] at RDD at PythonRDD.scala:43), which has no missing parents", "answer": "Submitting ResultStage {variables} ({variables} at {variables}), which has no missing parents"}
+{"query": "MemoryStore cleared", "answer": "MemoryStore cleared"}
+{"query": "Exception while deleting local spark dir: /opt/hdfs/nodemanager/usercache/curi/appcache/application_1448006111297_0137/blockmgr-2a4b09bf-53df-4934-b530-cf2931e85357", "answer": "Exception while deleting local spark dir: {variables}"}
+{"query": "Adding task set 4.1 with 1 tasks", "answer": "Adding task set {variables} with {variables} tasks"}
+{"query": "Starting the user application in a separate Thread", "answer": "Starting the user application in a separate Thread"}
+{"query": "Parents of final stage: List(ShuffleMapStage 4)", "answer": "Parents of final stage: List(ShuffleMapStage {variables})"}
+{"query": "running: Set()", "answer": "running: Set()"}
+{"query": "waiting: Set(ResultStage 38)", "answer": "waiting: Set(ResultStage {variables})"}
+{"query": "Error sending message [message = RetrieveSparkProps] in 1 attempts", "answer": "Error sending message [message = {variables}] in {variables} attempts"}
+{"query": "Shutdown hook called", "answer": "Shutdown hook called"}
+{"query": "Starting job: collect at IPLoM.py:124", "answer": "Starting job: collect at {variables}"}
+{"query": "Container marked as failed: container_1485248649253_0076_02_000002 on host: mesos-slave-08. Exit status: 143. Diagnostics: Container killed on request. Exit code is 143", "answer": "Container marked as failed: {variables} on host: {variables}. Exit status: {variables}. Diagnostics: Container killed on request. Exit code is {variables}"}
+{"query": "Add WebUI Filter. AddWebUIFilter(org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter,Map(PROXY_HOSTS -> mesos-master-1, PROXY_URI_BASES -> http://mesos-master-1:8088/proxy/application_1485248649253_0115),/proxy/application_1485248649253_0115)", "answer": "Add WebUI Filter. AddWebUIFilter({variables},Map(PROXY_HOSTS -> {variables}, PROXY_URI_BASES -> {variables}),{variables})"}
+{"query": "Got assigned task 8425", "answer": "Got assigned task {variables}"}
+{"query": "ShuffleMapStage 15 (reduceByKey at pnmf4.py:295) finished in 34.656 s", "answer": "ShuffleMapStage {variables} ({variables} at {variables}) finished in {variables} s"}
+{"query": "Registered signal handlers for [TERM, HUP, INT]", "answer": "Registered signal handlers for {variables}"}
+{"query": "Invoking stop() from shutdown hook", "answer": "Invoking stop() from shutdown hook"}
+{"query": "Exception while beginning fetch of 1 outstanding blocks (after 1 retries)", "answer": "Exception while beginning fetch of {variables} outstanding blocks (after {variables} retries)"}
+{"query": "BlockManager stopped", "answer": "BlockManager stopped"}
+{"query": "Driver now available: 10.10.34.11:34641", "answer": "Driver now available: {variables}"}
+{"query": "Exception in createBlockOutputStream", "answer": "Exception in createBlockOutputStream"}
+{"query": "Container marked as failed: container_1485248649253_0126_01_000011 on host: mesos-slave-09. Exit status: -100. Diagnostics: Container expired since it was unused", "answer": "Container marked as failed: {variables} on host: {variables}. Exit status: {variables}. Diagnostics: Container expired since it was unused"}
+{"query": "ResultStage 225 (collect at IPLoM.py:673) finished in 0.074 s", "answer": "ResultStage {variables} (collect at {variables}) finished in {variables} s"}
+{"query": "looking for newly runnable stages", "answer": "looking for newly runnable stages"}
+{"query": "Registering RDD 113 (reduceByKey at pnmf4.py:295)", "answer": "Registering RDD {variables} (reduceByKey at {variables})"}
+{"query": "Remoting shut down.", "answer": "Remoting shut down."}
+{"query": "Failed while starting block fetches", "answer": "Failed while starting block fetches"}
+{"query": "Starting job: count at pnmf4.py:358", "answer": "Starting job: count at {variables}"}
+{"query": "Resubmitting ShuffleMapStage 4 (reduceByKey at pnmf4.py:371) because some of its tasks had failed: 1", "answer": "Resubmitting ShuffleMapStage {variables} (reduceByKey at {variables}) because some of its tasks had failed: {variables}"}
+{"query": "Removing block manager BlockManagerId(6, mesos-slave-18, 43227)", "answer": "Removing block manager BlockManagerId({variables}, {variables}, {variables})"}
+{"query": "Excluding datanode DatanodeInfoWithStorage[10.10.34.15:50010,DS-8de4ae37-fac2-404a-a8e3-dcecd440f907,DISK]", "answer": "Excluding datanode DatanodeInfoWithStorage[{variables},{variables},{variables}]"}
+{"query": "Resubmitting failed stages", "answer": "Resubmitting failed stages"}
+{"query": "Found inactive connection to mesos-slave-20/10.10.34.30:32924, creating a new one.", "answer": "Found inactive connection to {variables}, creating a new one."}
+{"query": "Preparing Local resources", "answer": "Preparing Local resources"}
+{"query": "Ignoring response for RPC 9199225299799203224 from mesos-master-1/10.10.34.11:51096 (81 bytes) since it is not outstanding", "answer": "Ignoring response for RPC {variables} from {variables} ({variables} bytes) since it is not outstanding"}
+{"query": "Missing parents: List()", "answer": "Missing parents: List({variables})"}
+{"query": "Unregistering ApplicationMaster with FAILED (diag message: Uncaught exception: org.apache.spark.rpc.RpcTimeoutException: Cannot receive any reply in 120 seconds. This timeout is controlled by spark.rpc.askTimeout)", "answer": "Unregistering ApplicationMaster with {variables}"}
+{"query": "Uncaught exception in thread Thread[Executor task launch worker-1,5,main]", "answer": "Uncaught exception in thread Thread[Executor task launch {variables},{variables}]"}
+{"query": "Size of output statuses for shuffle 10 is 595 bytes", "answer": "Size of output statuses for shuffle {variables} is {variables} bytes"}
+{"query": "Cleaned RDD 127", "answer": "Cleaned RDD {variables}"}
+{"query": "Successfully started service 'sparkExecutorActorSystem' on port 60031.", "answer": "Successfully started service {variables} on port {variables}."}
+{"query": "Submitting ResultStage 209 (PythonRDD[413] at max at IPLoM.py:557), which has no missing parents", "answer": "Submitting ResultStage {variables} ({variables} at {variables}), which has no missing parents"}
+{"query": "mapred.task.is.map is deprecated. Instead, use mapreduce.task.ismap", "answer": "{variables} is deprecated. Instead, use {variables}"}
+{"query": "Waiting for spark context initialization", "answer": "Waiting for spark context initialization"}
+{"query": "Slf4jLogger started", "answer": "Slf4jLogger started"}
+{"query": "Removed 10 successfully in removeExecutor", "answer": "Removed {variables} successfully in removeExecutor"}
+{"query": "Total input paths to process : 1", "answer": "Total input paths to process : {variables}"}
+{"query": "Issue communicating with driver in heartbeater", "answer": "Issue communicating with driver in heartbeater"}
+{"query": "Container request (host: Any, capability: <memory:43929, vCores:5>)", "answer": "Container request (host: {variables}, capability: <memory:{variables}, vCores:{variables})"}
+{"query": "Updating epoch to 20 and clearing cache", "answer": "Updating epoch to {variables} and clearing cache"}
+{"query": "Registered executor NettyRpcEndpointRef(null) (mesos-slave-11:59248) with ID 15", "answer": "Registered executor NettyRpcEndpointRef({variables}) ({variables}) with ID {variables}"}
+{"query": "Registering the ApplicationMaster", "answer": "Registering the ApplicationMaster"}
+{"query": "Failed to get block(s) from mesos-master-1:45950", "answer": "Failed to get block(s) from {variables}"}

@@ -1,0 +1,64 @@
+{"query": "klogd 1.4.1, log source = /proc/kmsg started.", "answer": "klogd {variables}, log source = {variables} started."}
+{"query": "Shutting down NFS services: succeeded", "answer": "Shutting down NFS services: succeeded"}
+{"query": "DHCPREQUEST for 10.100.12.63 (10.100.12.250) from 00:11:43:e1:56:7b via eth1: unknown lease 10.100.12.63.", "answer": "DHCPREQUEST for {variables} from {variables} via {variables}: unknown lease {variables}."}
+{"query": "** Ignoring requests on eth1:0. If this is not what", "answer": "** Ignoring requests on {variables}. If this is not what"}
+{"query": "Enabling local filesystem quotas: succeeded", "answer": "Enabling local filesystem quotas: succeeded"}
+{"query": "failed", "answer": "failed"}
+{"query": "Linux agpgart interface v0.100 (c) Dave Jones", "answer": "Linux agpgart interface {variables} (c) {variables}"}
+{"query": "/tmp1: recovering journal", "answer": "{variables}: recovering journal"}
+{"query": "Trying to re-exec init", "answer": "Trying to re-exec init"}
+{"query": "PCI interrupt 0000:02:0e.0[A] -> GSI 46 (level, low) -> IRQ 177", "answer": "PCI interrupt {variables}[{variables}] -> GSI {variables} (level, {variables}) -> IRQ {variables}"}
+{"query": "smartd received signal 15: Terminated", "answer": "smartd received signal {variables}: Terminated"}
+{"query": "[INFO]: IB CliSessionThread PID= 24904", "answer": "[INFO]: IB CliSessionThread PID= {variables}"}
+{"query": "SELinux: Disabled at runtime.", "answer": "SELinux: Disabled at runtime."}
+{"query": "Kernel log daemon terminating.", "answer": "Kernel log daemon terminating."}
+{"query": "Kickstart: setup firstboot", "answer": "Kickstart: setup firstboot"}
+{"query": "kernel time sync enabled 0001", "answer": "kernel time sync enabled {variables}"}
+{"query": "Configuring kernel parameters: succeeded", "answer": "Configuring kernel parameters: {variables}"}
+{"query": "Sending on LPF/eth1/00:11:43:e3:ba:ad/D_net", "answer": "Sending on {variables}"}
+{"query": "peer disconnected: SNMPv2-SMI::enterprises.674.10892.1", "answer": "peer disconnected: {variables}"}
+{"query": "[/sbin/fsck.ext3 (1) -- /boot] fsck.ext3 -a /dev/sda1", "answer": "[{variables} ({variables}) -- {variables}] {variables} -a {variables}"}
+{"query": "LustreError: 14210:0:(obd_config.c:636:class_process_config()) no device for: ECHO_client_9", "answer": "LustreError: {variables}:({variables}) no device for: {variables}"}
+{"query": "fs.file-max = 562454", "answer": "fs.file-max = {variables}"}
+{"query": "time reset -0.153853 s", "answer": "time reset {variables} s"}
+{"query": "ehci_hcd 0000:00:1d.7: EHCI Host Controller", "answer": "{variables} {variables}: EHCI Host Controller"}
+{"query": "[KERNEL_IB][ib_mad_dispatch][/mnt_projects/sysapps/srmr]:MM_mr_get_keys failed", "answer": "[KERNEL_IB][ib_mad_dispatch][{variables}]:MM_mr_get_keys failed"}
+{"query": "eth0: no IPv6 routers present", "answer": "{variables}: no IPv6 routers present"}
+{"query": "ACPI: LAPIC (acpi_id[0x01] lapic_id[0x00] enabled)", "answer": "ACPI: LAPIC (acpi_id[{variables}] lapic_id[{variables}] enabled)"}
+{"query": "PCI Interrupt Routing Table [\\_SB_.PCI0.VPR0._PRT]", "answer": "PCI Interrupt Routing Table [{variables}]"}
+{"query": "Setting clock (localtime): Thu Nov 10 18:23:26 MST 2005 succeeded", "answer": "Setting clock (localtime): {variables} succeeded"}
+{"query": "Instrumentation Service EventID: 1306 Redundancy lost Redundancy unit: BMC Fan Redundancy Chassis location: Main System Chassis Previous redundancy state was: Unknown", "answer": "Instrumentation Service EventID: {variables} Redundancy lost Redundancy unit: {variables} Redundancy Chassis location: {variables} System Chassis Previous redundancy state was: {variables}"}
+{"query": "CPU: Hyper-Threading is disabled", "answer": "CPU: Hyper-Threading is disabled"}
+{"query": "rpc.statd shutdown succeeded", "answer": "{variables} shutdown succeeded"}
+{"query": "UDP: short packet: From 10.100.9.119:32771 44/12 to #112#:8649", "answer": "UDP: short packet: From {variables} {variables} to {variables}"}
+{"query": "rpc.mountd startup succeeded", "answer": "{variables} startup succeeded"}
+{"query": "Uniform Multi-Platform E-IDE driver Revision: 7.00alpha2", "answer": "Uniform Multi-Platform E-IDE driver Revision: {variables}"}
+{"query": "NET-SNMP version 5.1.2", "answer": "NET-SNMP version {variables}"}
+{"query": "STATS: dropped 603677", "answer": "STATS: dropped {variables}"}
+{"query": "ts_kernel_services: module license 'Proprietary' taints kernel.", "answer": "ts_kernel_services: module license {variables} taints kernel."}
+{"query": "step time server 10.100.0.250 offset -3600.005999 sec", "answer": "step time server {variables} offset {variables} sec"}
+{"query": "Checking root filesystem succeeded", "answer": "Checking {variables} filesystem succeeded"}
+{"query": "Configuration file /etc/smartd.conf parsed but has no entries (like /dev/hda)", "answer": "Configuration file {variables} parsed but has no entries (like {variables})"}
+{"query": "WARNING: Could not chdir to home directory /Net/usr/home/#95#: No such file or directory", "answer": "WARNING: Could not chdir to home directory {variables}: No such file or directory"}
+{"query": "Intel(R) PRO/1000 Network Driver - version 6.0.54-k2-NAPI", "answer": "Intel(R) PRO/{variables} Network Driver - version {variables}"}
+{"query": "checking if image is initramfs... it is", "answer": "checking if image is initramfs... it is"}
+{"query": "Kickstart Install: Dell OMSA Package", "answer": "Kickstart Install: {variables}"}
+{"query": "irqbalance startup succeeded", "answer": "{variables} startup succeeded"}
+{"query": "Lustre: 10914:0:(module.c:164:init_kportals_module()) maximum lustre stack 8192", "answer": "Lustre: {variables}:({variables}) maximum lustre stack {variables}"}
+{"query": "Security Scaffold v1.0.0 initialized", "answer": "Security Scaffold {variables} initialized"}
+{"query": "error: Bind to port 22 on 0.0.0.0 failed: Address already in use.", "answer": "error: Bind to port {variables} on {variables} failed: Address already in use."}
+{"query": "Lustre: Echo OBD driver; #10#@#11#", "answer": "Lustre: Echo OBD driver; {variables}"}
+{"query": "testing NMI watchdog ... OK.", "answer": "testing NMI watchdog ... OK."}
+{"query": "Kickstart Install: SUN JDK Package", "answer": "Kickstart Install: {variables}"}
+{"query": "Fusion MPT SCSI Host driver 3.02.18", "answer": "Fusion MPT SCSI Host driver {variables}"}
+{"query": "checking TSC synchronization across 2 CPUs: passed.", "answer": "checking TSC synchronization across {variables} CPUs: passed."}
+{"query": "divert: allocating divert_blk for eth1", "answer": "divert: allocating divert_blk for {variables}"}
+{"query": "[ib_sm_discovery.c:470]: Failed to GetNodeInfo() because of NO RESPONSE", "answer": "[{variables}]: Failed to GetNodeInfo() because of NO RESPONSE"}
+{"query": "Normal zone: 1830912 pages, LIFO batch:16", "answer": "{variables} pages, LIFO batch:{variables}"}
+{"query": "crond shutdown failed", "answer": "{variables} shutdown failed"}
+{"query": "mount.panfs warning:", "answer": "mount.panfs warning:"}
+{"query": "drivers/usb/input/hid-core.c: v2.0:USB HID core driver", "answer": "{variables}: {variables}:USB HID core driver"}
+{"query": "e1000: eth0: e1000_probe: Intel(R) PRO/1000 Network Connection", "answer": "{variables}: {variables}: {variables}: {variables} Network Connection"}
+{"query": "The latest information about MySQL is available on the web at", "answer": "The latest information about {variables} is available on the web at"}
+{"query": "ACPI: Processor [CPU1] (supports C1)", "answer": "ACPI: Processor [{variables}] (supports {variables})"}
+{"query": "Calibrating delay loop... 7127.04 BogoMIPS (lpj=3563520)", "answer": "Calibrating delay loop... {variables} BogoMIPS (lpj={variables})"}

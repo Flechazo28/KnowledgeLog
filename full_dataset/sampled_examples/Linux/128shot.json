@@ -1,0 +1,128 @@
+{"query": "Using tsc for high-res timesource", "answer": "Using tsc for high-res timesource"}
+{"query": "named startup succeeded", "answer": "{variables} startup succeeded"}
+{"query": "uhci_hcd 0000:00:1f.2: new USB bus registered, assigned bus number 1", "answer": "uhci_hcd {variables}: new USB bus registered, assigned bus number {variables}"}
+{"query": "Initializing random number generator: succeeded", "answer": "Initializing random number generator: succeeded"}
+{"query": "PCI: Using IRQ router PIIX/ICH [8086/2410] at 0000:00:1f.0", "answer": "PCI: Using IRQ router PIIX/ICH [{variables}] at {variables}"}
+{"query": "rpc.idmapd startup succeeded", "answer": "{variables} startup succeeded"}
+{"query": "Failure registering capabilities with the kernel", "answer": "Failure registering capabilities with the kernel"}
+{"query": "irqbalance startup succeeded", "answer": "{variables} startup succeeded"}
+{"query": "*** info [mice.c(1766)]:", "answer": "*** info [mice.c({variables})]:"}
+{"query": "EXT3-fs: mounted filesystem with ordered data mode.", "answer": "EXT3-fs: mounted filesystem with ordered data mode."}
+{"query": "Real Time Clock Driver v1.12", "answer": "Real Time Clock Driver {variables}"}
+{"query": "PCI: Found IRQ 11 for device 0000:00:1f.2", "answer": "PCI: Found IRQ {variables} for device {variables}"}
+{"query": "sendmail startup succeeded", "answer": "{variables} startup succeeded"}
+{"query": "ide0: BM-DMA at 0xffa0-0xffa7, BIOS settings: hda:DMA, hdb:pio", "answer": "ide0: BM-DMA at {variables}, BIOS settings: hda:{variables}, hdb:{variables}"}
+{"query": "3c59x: Donald Becker and others. www.scyld.com/network/vortex.html", "answer": "{variables}: Donald Becker and others. {variables}"}
+{"query": "gpm startup succeeded", "answer": "{variables} startup succeeded"}
+{"query": "session opened for user root by (uid=0)", "answer": "session opened for user {variables} by {variables}"}
+{"query": "Stopping MySQL: succeeded", "answer": "Stopping MySQL: succeeded"}
+{"query": "Bluetooth: Core ver 2.4", "answer": "Bluetooth: {variables} ver {variables}"}
+{"query": "Dentry cache hash table entries: 16384 (order: 4, 65536 bytes)", "answer": "Dentry cache hash table entries: {variables} (order: {variables}, {variables} bytes)"}
+{"query": "Jun 09 06:06:44 Privoxy(-150093696) Info: loading configuration file '/etc/privoxy/config':", "answer": "{variables} Privoxy({variables}) Info: loading configuration file {variables}"}
+{"query": "sm-client startup succeeded", "answer": "{variables} startup succeeded"}
+{"query": "pci_hotplug: PCI Hot Plug PCI Core version: 0.5", "answer": "pci_hotplug: PCI Hot Plug PCI Core version: {variables}"}
+{"query": "isapnp: Scanning for PnP cards...", "answer": "isapnp: Scanning for PnP cards..."}
+{"query": "session opened for user cyrus by (uid=0)", "answer": "session opened for user {variables} by {variables}"}
+{"query": "Capability LSM initialized", "answer": "Capability LSM initialized"}
+{"query": "Normal zone: 28334 pages, LIFO batch:6", "answer": "Normal zone: {variables} pages, LIFO batch:{variables}"}
+{"query": "kernel time sync disabled 0041", "answer": "kernel time sync disabled {variables}"}
+{"query": "User unknown timed out after 900 seconds at Sat Aug 27 18:30:18 2005", "answer": "User {variables} timed out after {variables} seconds at {variables}"}
+{"query": "Kernel command line: ro root=LABEL=/ rhgb quiet", "answer": "Kernel command line: ro root={variables} rhgb quiet"}
+{"query": "selinux_register_security: Registering secondary module capability", "answer": "selinux_register_security: Registering secondary module capability"}
+{"query": "TCP: Hash tables configured (established 8192 bind 16384)", "answer": "TCP: Hash tables configured (established {variables} bind {variables})"}
+{"query": "Bluetooth: RFCOMM ver 1.2", "answer": "Bluetooth: {variables} ver {variables}"}
+{"query": "xinetd Version 2.3.13 started with libwrap loadavg options compiled in.", "answer": "xinetd Version {variables} started with {variables} options compiled in."}
+{"query": "succeeded", "answer": "succeeded"}
+{"query": "Total HugeTLB memory allocated, 0", "answer": "Total HugeTLB memory allocated, {variables}"}
+{"query": "audit: initializing netlink socket (disabled)", "answer": "audit: initializing netlink socket (disabled)"}
+{"query": "authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=150.183.249.110 user=root", "answer": "authentication failure; logname={variables} uid={variables} euid={variables} tty={variables} ruser={variables} rhost={variables} user={variables}"}
+{"query": "using 1 CPU", "answer": "using {variables} CPU"}
+{"query": "md: md driver 0.90.0 MAX_MD_DEVS=256, MD_SB_DISKS=27", "answer": "md: md driver {variables} MAX_MD_DEVS={variables}, MD_SB_DISKS={variables}"}
+{"query": "Starting hpoj: succeeded", "answer": "Starting hpoj: succeeded"}
+{"query": "NET-SNMP version 5.1.1", "answer": "NET-SNMP version {variables}"}
+{"query": "Device: /dev/hda, found in smartd database.", "answer": "Device: {variables}, found in smartd database."}
+{"query": "RAMDISK: Compressed image found at block 0", "answer": "RAMDISK: Compressed image found at block {variables}"}
+{"query": "Bluetooth: L2CAP ver 2.1", "answer": "Bluetooth: {variables} ver {variables}"}
+{"query": "CPU 0 irqstacks, hard=02345000 soft=02344000", "answer": "CPU {variables} irqstacks, hard={variables} soft={variables}"}
+{"query": "PCI: Probing PCI hardware (bus 00)", "answer": "PCI: Probing PCI hardware (bus {variables})"}
+{"query": "Version 1.0.6 Starting", "answer": "Version {variables} Starting"}
+{"query": "Bluetooth: HCI socket layer initialized", "answer": "Bluetooth: HCI socket layer initialized"}
+{"query": "ALERT exited abnormally with [1]", "answer": "ALERT exited abnormally with {variables}"}
+{"query": "Uniform CD-ROM driver Revision: 3.20", "answer": "Uniform CD-ROM driver Revision: {variables}"}
+{"query": "syslogd startup succeeded", "answer": "{variables} startup succeeded"}
+{"query": "BIOS-e820: 0000000000100000 - 0000000007eae000 (usable)", "answer": "BIOS-e820: {variables} - {variables} (usable)"}
+{"query": "usbcore: registered new driver hid", "answer": "usbcore: registered new driver {variables}"}
+{"query": "Initializing Cryptographic API", "answer": "Initializing Cryptographic API"}
+{"query": "Built 1 zonelists", "answer": "Built {variables} zonelists"}
+{"query": "Kerberos authentication failed", "answer": "Kerberos authentication failed"}
+{"query": "DMI 2.3 present.", "answer": "DMI {variables} present."}
+{"query": "Authentication failed from 163.27.187.39 (163.27.187.39): Permission denied in replay cache code", "answer": "Authentication failed from {variables} ({variables}): Permission denied in replay cache code"}
+{"query": "EXT3-fs: write access will be enabled during recovery.", "answer": "EXT3-fs: write access will be enabled during recovery."}
+{"query": "Device: /dev/hda, opened", "answer": "Device: {variables}, opened"}
+{"query": "imps2: Auto-detected intellimouse PS/2", "answer": "imps2: Auto-detected intellimouse PS/2"}
+{"query": "serio: i8042 KBD port at 0x60,0x64 irq 1", "answer": "serio: i8042 KBD port at {variables},{variables} irq {variables}"}
+{"query": "SELinux: Initializing.", "answer": "SELinux: Initializing."}
+{"query": "ACPI: Interpreter disabled.", "answer": "ACPI: Interpreter disabled."}
+{"query": "configure: keyword \"authenticate\" unknown, line ignored", "answer": "configure: keyword {variables} unknown, line ignored"}
+{"query": "cdrom: open failed.", "answer": "cdrom: open failed."}
+{"query": "rsyncd version 2.6.2 starting, listening on port 873", "answer": "rsyncd version {variables} starting, listening on port {variables}"}
+{"query": "Starting pcmcia: succeeded", "answer": "Starting pcmcia: succeeded"}
+{"query": "Starting readahead: succeeded", "answer": "Starting readahead: succeeded"}
+{"query": "spamd startup succeeded", "answer": "{variables} startup succeeded"}
+{"query": "EXT3 FS on hda2, internal journal", "answer": "EXT3 FS on {variables}, internal journal"}
+{"query": "rpc.statd startup succeeded", "answer": "{variables} startup succeeded"}
+{"query": "automount startup succeeded", "answer": "{variables} startup succeeded"}
+{"query": "Transparent bridge - 0000:00:1e.0", "answer": "Transparent bridge - {variables}"}
+{"query": "Starting MySQL: succeeded", "answer": "Starting MySQL: succeeded"}
+{"query": "input: AT Translated Set 2 keyboard on isa0060/serio0", "answer": "input: {variables} on {variables}"}
+{"query": "SELinux: Unregistering netfilter hooks", "answer": "SELinux: Unregistering netfilter hooks"}
+{"query": "agpgart: AGP aperture is 64M @ 0xf4000000", "answer": "agpgart: AGP aperture is {variables} @ {variables}"}
+{"query": "ICH: chipset revision 2", "answer": "ICH: chipset revision {variables}"}
+{"query": "kernel.core_uses_pid = 1", "answer": "kernel.core_uses_pid = {variables}"}
+{"query": "Configuration file /etc/smartd.conf parsed.", "answer": "Configuration file {variables} parsed."}
+{"query": "connection from 61.199.220.226 (ark.dbstream.co.jp) at Sat Aug 13 11:45:26 2005", "answer": "connection from {variables} ({variables}) at {variables}"}
+{"query": "Home page is http://smartmontools.sourceforge.net/", "answer": "Home page is {variables}"}
+{"query": "FAILED LOGIN 1 FROM (null) FOR , Authentication failure", "answer": "FAILED LOGIN {variables} FROM ({variables}) FOR , Authentication failure"}
+{"query": "cupsd startup succeeded", "answer": "{variables} startup succeeded"}
+{"query": "running", "answer": "running"}
+{"query": "audit(1118297138.4294965368:0): initialized", "answer": "audit({variables}): initialized"}
+{"query": "Adding 262072k swap on /dev/hda3. Priority:-1 extents:1", "answer": "Adding {variables} swap on {variables}. Priority:{variables} extents:{variables}"}
+{"query": "*** info [startup.c(95)]:", "answer": "*** info [startup.c({variables})]:"}
+{"query": "listening on IPv4 interface eth0:7, 63.126.79.80#53", "answer": "listening on IPv4 interface {variables}, {variables}"}
+{"query": "klogd 1.4.1, log source = /proc/kmsg started.", "answer": "klogd {variables}, log source = {variables} started."}
+{"query": "Opened configuration file /etc/smartd.conf", "answer": "Opened configuration file {variables}"}
+{"query": "ide-floppy driver 0.99.newide", "answer": "ide-floppy driver {variables}"}
+{"query": "httpd startup succeeded", "answer": "{variables} startup succeeded"}
+{"query": "uhci_hcd 0000:00:1f.2: irq 11, io base 0000ff80", "answer": "uhci_hcd {variables}: irq {variables}, io base {variables}"}
+{"query": "klogd startup succeeded", "answer": "{variables} startup succeeded"}
+{"query": "apm: BIOS version 1.2 Flags 0x03 (Driver version 1.16ac)", "answer": "apm: BIOS version {variables} Flags {variables} (Driver version {variables})"}
+{"query": "Device: /dev/hda, is SMART capable. Adding to \"monitor\" list.", "answer": "Device: {variables}, is SMART capable. Adding to \"monitor\" list."}
+{"query": "removing device node '/udev/vcsa2'", "answer": "removing device node {variables}"}
+{"query": "uhci_hcd 0000:00:1f.2: UHCI Host Controller", "answer": "uhci_hcd {variables}: UHCI Host Controller"}
+{"query": "ACPI: Subsystem revision 20040326", "answer": "ACPI: Subsystem revision {variables}"}
+{"query": "ide1 at 0x170-0x177,0x376 on irq 15", "answer": "ide1 at {variables} on irq {variables}"}
+{"query": "Checking 'hlt' instruction... OK.", "answer": "Checking {variables} instruction... OK."}
+{"query": "VFS: Mounted root (ext2 filesystem).", "answer": "VFS: Mounted root (ext2 filesystem)."}
+{"query": "parport0: irq 7 detected", "answer": "parport0: irq {variables} detected"}
+{"query": "Starting background readahead:", "answer": "Starting background readahead:"}
+{"query": "ntpd startup succeeded", "answer": "{variables} startup succeeded"}
+{"query": "EXT3-fs: recovery complete.", "answer": "EXT3-fs: recovery complete."}
+{"query": "POSIX conformance testing by UNIFIX", "answer": "POSIX conformance testing by UNIFIX"}
+{"query": "parport0: PC-style at 0x378 (0x778) [PCSPP,TRISTATE,EPP]", "answer": "parport0: PC-style at {variables} ({variables}) [{variables}]"}
+{"query": "zapping low mappings.", "answer": "zapping low mappings."}
+{"query": "HCI daemon ver 2.4 started", "answer": "HCI daemon ver {variables} started"}
+{"query": "getpeername (ftpd): Transport endpoint is not connected", "answer": "getpeername (ftpd): Transport endpoint is not connected"}
+{"query": "couldn't add command channel 127.0.0.1#953: not found", "answer": "couldn't add command channel {variables} not found"}
+{"query": "smartd startup succeeded", "answer": "{variables} startup succeeded"}
+{"query": "Mounting other filesystems: succeeded", "answer": "Mounting other filesystems: succeeded"}
+{"query": "portmap startup succeeded", "answer": "{variables} startup succeeded"}
+{"query": "isapnp: No Plug & Play device found", "answer": "isapnp: No Plug & Play device found"}
+{"query": "ttloop: read: Connection reset by peer", "answer": "ttloop: read: Connection reset by peer"}
+{"query": "hda: max request size: 128KiB", "answer": "hda: max request size: {variables}"}
+{"query": "loading configuration from '/etc/named.conf'", "answer": "loading configuration from {variables}"}
+{"query": "bad username []", "answer": "bad username [{variables}]"}
+{"query": "connection from 61.218.67.60 (mail.net-star.com.tw) at Mon Jun 13 02:01:27 2005", "answer": "connection from {variables} ({variables}) at {variables}"}
+{"query": "Calibrating delay loop... 1441.79 BogoMIPS", "answer": "Calibrating delay loop... {variables} BogoMIPS"}
+{"query": "synchronized to LOCAL(0), stratum=10", "answer": "synchronized to LOCAL({variables}), stratum={variables}"}
+{"query": "connection from 68.143.90.52 (iis.willowtec.com) at Tue Aug 16 03:59:58 2005", "answer": "connection from {variables} ({variables}) at {variables}"}
+{"query": "agpgart: Maximum main memory to use for agp memory: 93M", "answer": "agpgart: Maximum main memory to use for agp memory: {variables}"}

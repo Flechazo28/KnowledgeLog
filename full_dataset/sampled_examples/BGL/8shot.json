@@ -1,0 +1,8 @@
+{"query": "external input interrupt (unit=0x02 bit=0x09): torus sender x+ retransmission error was corrected", "answer": "external input interrupt (unit={variables} bit={variables}): torus sender {variables} retransmission error was corrected"}
+{"query": "machine check status register: 0xe0800000", "answer": "machine check status register: {variables}"}
+{"query": "ciod: pollControlDescriptors: Detected the debugger died.", "answer": "ciod: pollControlDescriptors: Detected the debugger died."}
+{"query": "ddr: activating redundant bit steering: rank=0 symbol=28", "answer": "ddr: activating redundant bit steering: rank={variables} symbol={variables}"}
+{"query": "command manager unit summary.....................0", "answer": "command manager unit summary.....................{variables}"}
+{"query": "PrepareForService shutting down NodeCard(mLctn(R11-M1-NB), mCardSernum(203231503833343000000000594c31304b34323831303143), mLp(FF:F2:9F:16:E7:14:00:0D:60:E9:18:EB), mIp(10.1.1.75), mType(4)) as part of Service Action 221", "answer": "PrepareForService shutting down NodeCard({variables}, {variables}, {variables}, {variables}, {variables}) as part of Service Action {variables}"}
+{"query": "data store interrupt caused by icbi.........0", "answer": "data store interrupt caused by icbi.........{variables}"}
+{"query": "CE sym 10, at 0x18065780, mask 0x02", "answer": "CE sym {variables}, at {variables}, mask {variables}"}

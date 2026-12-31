@@ -1,0 +1,8 @@
+{"query": "Launching container container_1485248649253_0099_01_000049 for on host mesos-slave-06", "answer": "Launching container {variables} for on host {variables}"}
+{"query": "Removing RDD 75 from persistence list", "answer": "Removing RDD {variables}"}
+{"query": "Created broadcast 0 from textFile at NativeMethodAccessorImpl.java:-2", "answer": "Created broadcast {variables} from textFile at {variables}"}
+{"query": "Input split: Paths:/yxsu/dataset/ImageNet/ILSVRC2012_img_test/ILSVRC2012_test_00036008.JPEG:0+158115", "answer": "Input split: {variables}+{variables}"}
+{"query": "Told to re-register on heartbeat", "answer": "Told to re-register on heartbeat"}
+{"query": "Failed to get block(s) from mesos-master-1:45950", "answer": "Failed to get block(s) from {variables}"}
+{"query": "Still have 1 requests outstanding when connection from mesos-slave-21/10.10.34.31:53449 is closed", "answer": "Still have {variables} requests outstanding when connection from {variables} is closed"}
+{"query": "Opening proxy : mesos-slave-27:49350", "answer": "Opening proxy : {variables}"}

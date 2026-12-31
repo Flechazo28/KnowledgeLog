@@ -1,0 +1,32 @@
+{"query": "power/control problem", "answer": "power/control problem"}
+{"query": "running", "answer": "running"}
+{"query": "Link error", "answer": "Link error"}
+{"query": "Targeting domains:node-D7 and nodes:node-[232-255] child of command 1955", "answer": "Targeting domains:{variables} and nodes:{variables}"}
+{"query": "Failed subcommands 3923\\ 3927\\ 3939", "answer": "Failed subcommands {variables}"}
+{"query": "responding", "answer": "responding"}
+{"query": "wait (command 2185)", "answer": "wait (command {variables})"}
+{"query": "no recent update", "answer": "no recent update"}
+{"query": "Temperature (43C) exceeds warning threshold", "answer": "Temperature {variables} exceeds warning threshold"}
+{"query": "Fan speeds ( 3552 3534 3375 **** 3515 3479 )", "answer": "Fan speeds ( {variables} )"}
+{"query": "configured out", "answer": "configured out"}
+{"query": "power/control ok", "answer": "power/control ok"}
+{"query": "NIFF: node node-95 detected a failed network connection on network 5.5.224.0 via interface alt0", "answer": "NIFF: node {variables} detected a failed network connection on network {variables} via interface {variables}"}
+{"query": "member_delete (command 3914)", "answer": "member_delete (command {variables})"}
+{"query": "1 failed to configure resourcemgmt subsystem err = 10", "answer": "{variables} failed to configure resourcemgmt subsystem err = {variables}"}
+{"query": "Targeting domains:node-D4 and nodes:node-140", "answer": "Targeting domains:{variables} and nodes:{variables}"}
+{"query": "ClusterFileSystem: ServerFileSystem domain root6_local is no longer served by node node-5", "answer": "ClusterFileSystem: ServerFileSystem domain {variables} is no longer served by node {variables}"}
+{"query": "Fan speeds ( 3552 3534 3375 4272 3515 3479 )", "answer": "Fan speeds ( {variables} )"}
+{"query": "fan failure\\ ambient=26", "answer": "fan failure\\ ambient={variables}"}
+{"query": "update received", "answer": "update received"}
+{"query": "PSU status ( off on )", "answer": "PSU status ({variables} {variables})"}
+{"query": "blocked", "answer": "blocked"}
+{"query": "Link in reset", "answer": "Link in reset"}
+{"query": "ambient=41 threshold exceeded", "answer": "ambient={variables}"}
+{"query": "closing", "answer": "closing"}
+{"query": "Command has been aborted", "answer": "Command has been aborted"}
+{"query": "halt (command 3163)", "answer": "halt (command {variables})"}
+{"query": "not responding", "answer": "not responding"}
+{"query": "Link ok", "answer": "Link ok"}
+{"query": "risBoot (command 1899)", "answer": "risBoot (command {variables})"}
+{"query": "Link error on broadcast tree Interconnect-1T00:00:2:0", "answer": "Link error on broadcast tree {variables}"}
+{"query": "psu failure\\ ambient=31", "answer": "psu failure\\ ambient={variables}"}

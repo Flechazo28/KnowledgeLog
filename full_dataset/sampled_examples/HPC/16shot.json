@@ -1,0 +1,16 @@
+{"query": "haltcluster (command 2373)", "answer": "haltcluster (command {variables})"}
+{"query": "1 failed to configure resourcemgmt subsystem err = 10", "answer": "{variables} failed to configure resourcemgmt subsystem err = {variables}"}
+{"query": "not responding", "answer": "not responding"}
+{"query": "boot (command 4145)", "answer": "boot (command {variables})"}
+{"query": "clusterAddMember (command 1903)", "answer": "clusterAddMember (command {variables})"}
+{"query": "active", "answer": "active"}
+{"query": "update received", "answer": "update received"}
+{"query": "Link ok", "answer": "Link ok"}
+{"query": "starting", "answer": "starting"}
+{"query": "Command Failed on: node-224\\ node-225\\ node-226\\ node-227\\ node-228\\ node-229\\ node-230\\ node-231", "answer": "Command Failed on: {variables}"}
+{"query": "no recent update", "answer": "no recent update"}
+{"query": "power/control ok", "answer": "power/control ok"}
+{"query": "ServerFileSystem: An ServerFileSystem domain panic has occurred on storage911", "answer": "ServerFileSystem: An ServerFileSystem domain panic has occurred on {variables}"}
+{"query": "Link in reset", "answer": "Link in reset"}
+{"query": "running", "answer": "running"}
+{"query": "psu failure\\ ambient=28", "answer": "psu failure\\ ambient={variables}"}

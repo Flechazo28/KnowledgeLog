@@ -1,0 +1,8 @@
+{"query": "process_limit: processing hard nofile 32768 for DEFAULT", "answer": "process_limit: processing hard nofile {variables} for DEFAULT"}
+{"query": "kernel.sysrq = 0", "answer": "kernel.sysrq = {variables}"}
+{"query": "auths-pam: PAM subprocess returned packet SSH_PAM_OP_ERROR. (err_num: 7, err_msg: Authentication failure)", "answer": "auths-pam: PAM subprocess returned packet SSH_PAM_OP_ERROR. (err_num: {variables}, err_msg: {variables})"}
+{"query": "smartd version 5.33 [x86_64-redhat-linux-gnu] Copyright (C) 2002-4 Bruce Allen", "answer": "smartd version {variables} [{variables}] Copyright (C) {variables} Bruce Allen"}
+{"query": "SCSI subsystem initialized", "answer": "SCSI subsystem initialized"}
+{"query": "SCSI device sda: 143114240 512-byte hdwr sectors (73274 MB)", "answer": "SCSI device {variables}: {variables} {variables}-byte hdwr sectors ({variables} MB)"}
+{"query": "Sending on LPF/eth0/00:11:43:e3:94:9a/admin_net", "answer": "Sending on {variables}"}
+{"query": "jAEB23nv029880: SYSERR(root): queueup: cannot create queue file qfjAEB23nv029880, euid=51, fd=-1, fp=0x0: No space left on device", "answer": "{variables}: SYSERR({variables}): queueup: cannot create queue file {variables}, euid={variables}, fd={variables}, fp={variables}: No space left on device"}

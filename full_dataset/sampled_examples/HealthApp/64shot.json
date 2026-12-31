@@ -1,0 +1,64 @@
+{"query": "getGoalNotificationShowStatus", "answer": "getGoalNotificationShowStatus"}
+{"query": "onReceive action: android.intent.action.SCREEN_ON", "answer": "onReceive action: {variables}"}
+{"query": "getStepCounterStatus= true", "answer": "getStepCounterStatus= {variables}"}
+{"query": "timeStamp back,extendReportTimeStamp=1514105308000", "answer": "timeStamp back,extendReportTimeStamp={variables}"}
+{"query": "startInsertSportSync first 500 steps sync,do all sync", "answer": "startInsertSportSync first {variables} steps sync,do all sync"}
+{"query": "setServiceRestartRecord=1514100778324", "answer": "setServiceRestartRecord={variables}"}
+{"query": "startStepCounter enter...", "answer": "startStepCounter enter..."}
+{"query": "uploadStaticsToDB() onResult type = 4 obj=true", "answer": "uploadStaticsToDB() onResult type = {variables} obj={variables}"}
+{"query": "saveHealthDetailData() deviceID = 2,clientID=1,id=1", "answer": "saveHealthDetailData() deviceID = {variables},clientID={variables},id={variables}"}
+{"query": "start compare with midware counter", "answer": "start compare with midware counter"}
+{"query": "new date =20171224, type=40006,15420.0,old=15120.0", "answer": "new date ={variables}, type={variables},old={variables}"}
+{"query": "getTodayBasicStandardSteps= 1514100778366##0##5017", "answer": "getTodayBasicStandardSteps= {variables}"}
+{"query": "getWriteDBLastDataMinute", "answer": "getWriteDBLastDataMinute"}
+{"query": "stepSyncOrNot appSynTimes is 0, statsyncTimes is 0", "answer": "stepSyncOrNot appSynTimes is {variables}, statsyncTimes is {variables}"}
+{"query": "getIntercepterDistance from Prefence success and intercepterDistanceStr= 1513941509364##0.0", "answer": "getIntercepterDistance from Prefence success and intercepterDistanceStr= {variables}"}
+{"query": "the first init mLastReportTimeStamp1514100674406", "answer": "the first init {variables}"}
+{"query": "rebuild notification", "answer": "rebuild notification"}
+{"query": "getDiffTotalCalories", "answer": "getDiffTotalCalories"}
+{"query": "upLoadOneMinuteDataToEngine time=25234810,0,56,0,20002", "answer": "upLoadOneMinuteDataToEngine time={variables}"}
+{"query": "registersensorsuccess: true", "answer": "registersensorsuccess: {variables}"}
+{"query": "userInfo changed detail", "answer": "userInfo changed detail"}
+{"query": "getMidWareCache mRemote=com.huawei.health.c.c@d990a94", "answer": "getMidWareCache mRemote={variables}"}
+{"query": "isScreenOn true", "answer": "isScreenOn {variables}"}
+{"query": "supportPrivateStandStepcounter=true,supportStandStepCounter=true", "answer": "supportPrivateStandStepcounter={variables},supportStandStepCounter={variables}"}
+{"query": "upDateHealthNotification()|214|7.14|10000", "answer": "upDateHealthNotification()|{variables}|{variables}|{variables}"}
+{"query": "InsertEvent success begin:25235424 end:25235425", "answer": "InsertEvent success begin:{variables} end:{variables}"}
+{"query": "setGoalNotifiShownRecord 1514112824312 true", "answer": "setGoalNotifiShownRecord {variables}"}
+{"query": "reStartStepCounter", "answer": "reStartStepCounter"}
+{"query": "initBinder() app = 1, packageName = com.huawei.health", "answer": "initBinder() app = {variables}, packageName = {variables}"}
+{"query": "MyGetDetailDataCallback onResult bundle == null", "answer": "MyGetDetailDataCallback onResult bundle == {variables}"}
+{"query": "getARDebugConfig", "answer": "getARDebugConfig"}
+{"query": "getMidWareStepCountService: isSystemApp = true", "answer": "getMidWareStepCountService: isSystemApp = {variables}"}
+{"query": "getBinderPackageName packageName = com.huawei.health", "answer": "getBinderPackageName packageName = {variables}"}
+{"query": "startSync hiSyncOption = HiSyncOption{syncAction=2, syncMethod=2, syncScope=0, syncDataType=20000, syncModel=2, pushAction=0},app = 1 who = 1", "answer": "startSync hiSyncOption = HiSyncOption{syncAction={variables}, syncMethod={variables}, syncScope={variables}, syncDataType={variables}, syncModel={variables}, pushAction={variables}},app = {variables} who = {variables}"}
+{"query": "startInsertSportSync start auto sync,app is 1", "answer": "startInsertSportSync start auto sync,app is {variables}"}
+{"query": "initDataManager enter...", "answer": "initDataManager enter..."}
+{"query": "getDeviceShutDownBoolean shutDown=false", "answer": "getDeviceShutDownBoolean shutDown={variables}"}
+{"query": "FAILED_ERROR_DATA", "answer": "FAILED_ERROR_DATA"}
+{"query": "getAppContext() isAppValid health or wear, packageName = com.huawei.health", "answer": "getAppContext() isAppValid health or wear, packageName = {variables}"}
+{"query": "setDeviceClassType=1", "answer": "setDeviceClassType={variables}"}
+{"query": "insertHiHealthData() end totalTime = 8", "answer": "insertHiHealthData() end totalTime = {variables}"}
+{"query": "checkInsertStatus stepSum or calorieSum is enough", "answer": "checkInsertStatus stepSum or calorieSum is enough"}
+{"query": "checkInsertStatus stepStatSum or calorieStatSum is enough", "answer": "checkInsertStatus stepStatSum or calorieStatSum is enough"}
+{"query": "getStepsNotificationShowStatus= false", "answer": "getStepsNotificationShowStatus= {variables}"}
+{"query": "closeNotification...", "answer": "closeNotification..."}
+{"query": "startStepCounterInter stand", "answer": "startStepCounterInter stand"}
+{"query": "initStepCounter : deviceType 1", "answer": "initStepCounter : deviceType {variables}"}
+{"query": "getMidWareStepCountService: pkgName = com.huawei.systemserver, service = com.huawei.systemserver.ihealth.connectivity.HwStepCounterService", "answer": "getMidWareStepCountService: pkgName = {variables}, service = {variables}"}
+{"query": "moveOldData()", "answer": "moveOldData()"}
+{"query": "onBind intent = Intent { act=com.huawei.hihealthservice.HiHealthService pkg=com.huawei.health }", "answer": "onBind intent = Intent { act={variables} pkg={variables} }"}
+{"query": "registerDynamicBroadcastReceiver", "answer": "registerDynamicBroadcastReceiver"}
+{"query": "readXmlIfSupportEX result=true", "answer": "readXmlIfSupportEX result={variables}"}
+{"query": "getStepsTarget", "answer": "getStepsTarget"}
+{"query": "screen status unknown,think screen on", "answer": "screen status unknown,think screen {variables}"}
+{"query": "uploadStaticsToDB failed message=true", "answer": "uploadStaticsToDB failed message={variables}"}
+{"query": "getStepsNotificationShowStatus", "answer": "getStepsNotificationShowStatus"}
+{"query": "processHandleBroadcastAction action:com.huawei.health.WIDGET_DISABLE", "answer": "processHandleBroadcastAction action:{variables}"}
+{"query": "context=com.huawei.health.manager.DaemonService@c6229ff", "answer": "context={variables}"}
+{"query": "supportStandStepCounter true", "answer": "supportStandStepCounter {variables}"}
+{"query": "getStringHuid() who is com.huawei.health", "answer": "getStringHuid() who is {variables}"}
+{"query": "onStandStepChanged 11903", "answer": "onStandStepChanged {variables}"}
+{"query": "initUserPrivacy the userPrivacy is true", "answer": "initUserPrivacy the userPrivacy is {variables}"}
+{"query": "getGoalNotificationShowStatus= true", "answer": "getGoalNotificationShowStatus= {variables}"}
+{"query": "initEnviroument", "answer": "initEnviroument"}

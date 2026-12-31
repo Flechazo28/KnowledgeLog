@@ -1,0 +1,8 @@
+{"query": "Connection closed by 183.238.178.195 [preauth]", "answer": "Connection closed by {variables} [preauth]"}
+{"query": "Received disconnect from 183.62.140.253: 11: Bye Bye [preauth]", "answer": "Received disconnect from {variables}: {variables}: Bye Bye [preauth]"}
+{"query": "Invalid user test from 183.62.140.253", "answer": "Invalid user {variables} from {variables}"}
+{"query": "Disconnecting: Too many authentication failures for admin [preauth]", "answer": "Disconnecting: Too many authentication failures for {variables} [preauth]"}
+{"query": "fatal: no hostkey alg [preauth]", "answer": "fatal: no hostkey alg [preauth]"}
+{"query": "PAM 5 more authentication failures; logname= uid=0 euid=0 tty=ssh ruser= rhost=119.145.21.178 user=root", "answer": "PAM {variables} more authentication failures; logname={variables} uid={variables} euid={variables} tty={variables} ruser={variables} rhost={variables} user={variables}"}
+{"query": "error: Received disconnect from 195.154.63.158: 3: com.jcraft.jsch.JSchException: Auth fail [preauth]", "answer": "error: Received disconnect from {variables}: {variables}: {variables}: Auth fail [preauth]"}
+{"query": "Failed password for root from 183.62.140.253 port 58518 ssh2", "answer": "Failed password for {variables} from {variables} port {variables} ssh2"}

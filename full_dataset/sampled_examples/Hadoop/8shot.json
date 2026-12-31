@@ -1,0 +1,8 @@
+{"query": "Default file system [hdfs://msra-sa-41:9000]", "answer": "Default file system [{variables}]"}
+{"query": "ATTEMPT_START task_1445144423722_0020_m_000002", "answer": "ATTEMPT_START {variables}"}
+{"query": "IPC Server Responder: starting", "answer": "IPC Server Responder: starting"}
+{"query": "I/O error constructing remote block reader.", "answer": "I/O error constructing remote block reader."}
+{"query": "DFS Read", "answer": "DFS Read"}
+{"query": "OutputCommitter set in config null", "answer": "OutputCommitter set in config {variables}"}
+{"query": "Assigning MSRA-SA-39.fareast.corp.microsoft.com:13562 with 5 to fetcher#4", "answer": "Assigning {variables} with {variables} to {variables}"}
+{"query": "mapResourceRequest:<memory:1024, vCores:1>", "answer": "mapResourceRequest:<memory:{variables}, vCores:{variables}"}

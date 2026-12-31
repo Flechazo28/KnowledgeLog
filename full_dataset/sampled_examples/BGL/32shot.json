@@ -1,0 +1,32 @@
+{"query": "program interrupt: unimplemented operation..0", "answer": "program interrupt: unimplemented operation..{variables}"}
+{"query": "d-cache search parity error.......0", "answer": "d-cache search parity error.......{variables}"}
+{"query": "Ido chip status changed: FF:F2:9F:16:C9:63:00:0D:60:E9:36:9C ip=10.3.1.147 v=13 t=4 status=M Tue Jun 21 07:36:58 PDT 2005", "answer": "Ido chip status changed: {variables} ip={variables} v={variables} t={variables} status={variables} {variables}"}
+{"query": "program interrupt: imprecise exception......0", "answer": "program interrupt: imprecise exception......{variables}"}
+{"query": "ciod: LOGIN chdir(/p/gb2/draeger/benchmark/dat32k_060205) failed: No such file or directory", "answer": "ciod: LOGIN chdir({variables}) failed: No such file or directory"}
+{"query": "regctl scancom interface.........................0", "answer": "regctl scancom interface.........................{variables}"}
+{"query": "debug interrupt enable............0", "answer": "debug interrupt enable............{variables}"}
+{"query": "interrupt threshold...0", "answer": "interrupt threshold...{variables}"}
+{"query": "general purpose registers:", "answer": "general purpose registers:"}
+{"query": "floating point operation....................0", "answer": "floating point operation....................{variables}"}
+{"query": "tlb error.........................0", "answer": "tlb error.........................{variables}"}
+{"query": "disable trace broadcast..................0", "answer": "disable trace broadcast..................{variables}"}
+{"query": "data write plb error..............0", "answer": "data write plb error..............{variables}"}
+{"query": "guaranteed data cache block touch........1", "answer": "guaranteed data cache block touch........{variables}"}
+{"query": "ciod: LOGIN chdir(/p/gb2/cjmundy/RUN_MED) failed: Permission denied", "answer": "ciod: LOGIN chdir({variables}) failed: Permission denied"}
+{"query": "parity error in read queue 0...................0", "answer": "parity error in read queue {variables}...................{variables}"}
+{"query": "capture valid.........1", "answer": "capture valid.........{variables}"}
+{"query": "machine check: i-fetch......................0", "answer": "machine check: i-fetch......................{variables}"}
+{"query": "disable store gathering..................0", "answer": "disable store gathering..................{variables}"}
+{"query": "icache prefetch depth....................0", "answer": "icache prefetch depth....................{variables}"}
+{"query": "command manager unit summary.....................0", "answer": "command manager unit summary.....................{variables}"}
+{"query": "critical input interrupt enable...0", "answer": "critical input interrupt enable...{variables}"}
+{"query": "machine check interrupt (bit=0x10): L2 DCU read error", "answer": "machine check interrupt (bit={variables}): L2 DCU read error"}
+{"query": "idoproxydb has been started: $Name: DRV142_2005 $ Input parameters: -enableflush -loguserinfo db.properties BlueGene1", "answer": "idoproxydb has been started: $Name: {variables} $ Input parameters: {variables}"}
+{"query": "correctable error.....1", "answer": "correctable error.....{variables}"}
+{"query": "auxiliary processor.........................0", "answer": "auxiliary processor.........................{variables}"}
+{"query": "disable flagging of DDR UE's as major internal error.0", "answer": "disable flagging of DDR UE's as major internal error.{variables}"}
+{"query": "generating core.3754", "answer": "generating core.{variables}"}
+{"query": "1 torus receiver y+ input pipe error(s) (dcr 0x02ee) detected and corrected", "answer": "{variables} torus receiver {variables} input pipe error(s) (dcr {variables}) detected and corrected"}
+{"query": "memory manager address parity error..............0", "answer": "memory manager address parity error..............{variables}"}
+{"query": "L3 ecc control register: 00000000", "answer": "L3 ecc control register: {variables}"}
+{"query": "SerialNumber(000000000000000000000000fff29f16eb54000d60e914ab) IpAddress(10.0.0.237) Status(A)", "answer": "SerialNumber({variables}) IpAddress({variables}) Status({variables})"}

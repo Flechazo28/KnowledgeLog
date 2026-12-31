@@ -1,0 +1,64 @@
+{"query": "program interrupt: illegal instruction......0", "answer": "program interrupt: illegal instruction......{variables}"}
+{"query": "job 20251 timed out. Block freed.", "answer": "job {variables} timed out. Block freed."}
+{"query": "max number of outstanding prefetches.....7", "answer": "max number of outstanding prefetches.....{variables}"}
+{"query": "store operation.............................1", "answer": "store operation.............................{variables}"}
+{"query": "icache prefetch depth....................0", "answer": "icache prefetch depth....................{variables}"}
+{"query": "d-cache flush parity error........1", "answer": "d-cache flush parity error.......{variables}"}
+{"query": "interrupt threshold...0", "answer": "interrupt threshold...{variables}"}
+{"query": "parity error in read queue 0...................0", "answer": "parity error in read queue {variables}...................{variables}"}
+{"query": "Controlling BG/L rows [ 0 1 2 3 ]", "answer": "Controlling BG/L rows [ {variables} ]"}
+{"query": "Starting SystemController", "answer": "Starting SystemController"}
+{"query": "SerialNumber(000000000000000000000000fff29f16ebb3000d60e9144c) IpAddress(10.0.1.12) Status(A)", "answer": "SerialNumber({variables}) IpAddress({variables}) Status({variables})"}
+{"query": "ciod: cpu 0 at treeaddr 149 sent unrecognized message 0xffffffff", "answer": "ciod: cpu {variables} at treeaddr {variables} sent unrecognized message {variables}"}
+{"query": "auxiliary processor.........................0", "answer": "auxiliary processor.........................{variables}"}
+{"query": "Node card VPD check: U11 node in processor card slot J03 do not match. VPD ecid 07400D48202FFFFF020B1BF09EE5, found 07421032442FFFFF0D0F1B70C6E0", "answer": "Node card VPD check: {variables} node in processor card slot {variables} do not match. VPD ecid {variables}, found {variables}"}
+{"query": "address parity error..0", "answer": "address parity error..{variables}"}
+{"query": "instruction plb error.............0", "answer": "instruction plb error.............{variables}"}
+{"query": "floating pt ex mode 0 enable......0", "answer": "floating pt ex mode {variables} enable......{variables}"}
+{"query": "ciod: Error creating node map from file /p/gb2/cabot/miranda/newmaps/8k_128x64x1_8x4x4.map: No child processes", "answer": "ciod: Error creating node map from file {variables}: No child processes"}
+{"query": "correctable error detected in EDRAM bank 1.....0", "answer": "correctable error detected in EDRAM bank {variables}"}
+{"query": "command manager unit summary.....................0", "answer": "command manager unit summary.....................{variables}"}
+{"query": "EndServiceAction is restarting the NodeCards in midplane R02-M1 as part of Service Action 223", "answer": "EndServiceAction is restarting the NodeCards in midplane {variables} as part of Service Action {variables}"}
+{"query": "MidplaneSwitchController performing bit sparing on R27-M1-L3-U18-C bit 3", "answer": "MidplaneSwitchController performing bit sparing on {variables} bit {variables}"}
+{"query": "memory manager address parity error..............0", "answer": "memory manager address parity error..............{variables}"}
+{"query": "size of DDR we are caching...............1 (512M)", "answer": "size of DDR we are caching...............{variables} ({variables})"}
+{"query": "general purpose registers:", "answer": "general purpose registers:"}
+{"query": "ciod: LOGIN chdir(/p/gb2/cjmundy/RUN_MED) failed: Permission denied", "answer": "ciod: LOGIN chdir({variables}) failed: Permission denied"}
+{"query": "ciodb has been restarted.", "answer": "ciodb has been restarted."}
+{"query": "correctable error detected in directory 0......0", "answer": "correctable error detected in directory {variables}"}
+{"query": "idoproxydb has been started: $Name: DRV202_2005 $ Input parameters: -enableflush -loguserinfo db.properties BlueGene1", "answer": "idoproxydb has been started: $Name: {variables} $ Input parameters: {variables}"}
+{"query": "memory manager miscompare........................0", "answer": "memory manager miscompare........................{variables}"}
+{"query": "error threshold, consider replacing the card", "answer": "error threshold, consider replacing the card"}
+{"query": "memory manager RMW buffer parity.................0", "answer": "memory manager RMW buffer parity.................{variables}"}
+{"query": "tlb error.........................0", "answer": "tlb error.........................{variables}"}
+{"query": "turn on hidden refreshes.................1", "answer": "turn on hidden refreshes.................{variables}"}
+{"query": "data address space................0", "answer": "data address space................{variables}"}
+{"query": "1 ddr errors(s) detected and corrected on rank 0, symbol 34, bit 1", "answer": "{variables} ddr errors(s) detected and corrected on rank {variables}, symbol {variables} bit {variables}"}
+{"query": "machine check: i-fetch......................0", "answer": "machine check: i-fetch......................{variables}"}
+{"query": "program interrupt: trap instruction.........0", "answer": "program interrupt: trap instruction.........{variables}"}
+{"query": "exception syndrome register: 0x00800000", "answer": "exception syndrome register: {variables}"}
+{"query": "qw trapped............0", "answer": "qw trapped............{variables}"}
+{"query": "8 torus receiver y+ input pipe error(s) (dcr 0x02ee) detected and corrected", "answer": "{variables} torus receiver {variables} input pipe error(s) (dcr {variables}) detected and corrected"}
+{"query": "rror threshold, consider replacing the card", "answer": "rror threshold, consider replacing the card"}
+{"query": "L3 ecc status register: 00200000", "answer": "L3 ecc status register: {variables}"}
+{"query": "suppressing further interrupts of same type", "answer": "suppressing further interrupts of same type"}
+{"query": "special purpose registers:", "answer": "special purpose registers:"}
+{"query": "disable all access to cache directory....0", "answer": "disable all access to cache directory....{variables}"}
+{"query": "machine check interrupt (bit=0x10): L2 DCU read error", "answer": "machine check interrupt (bit={variables}): L2 DCU read error"}
+{"query": "rts panic! - stopping execution", "answer": "rts panic! - stopping execution"}
+{"query": "memory manager uncorrectable error...............1", "answer": "memory manager uncorrectable error...............{variables}"}
+{"query": "CE sym 2, at 0x1b85f480, mask 0x08", "answer": "CE sym {variables}, at {variables}, mask {variables}"}
+{"query": "wait state enable.................0", "answer": "wait state enable.................{variables}"}
+{"query": "program interrupt: fp cr field .............0", "answer": "program interrupt: fp cr field .............{variables}"}
+{"query": "memory manager address error.....................0", "answer": "memory manager address error.....................{variables}"}
+{"query": "machine state register: 0x00002000", "answer": "machine state register: {variables}"}
+{"query": "prefetch depth for core 1................1", "answer": "prefetch depth for core {variables}................{variables}"}
+{"query": "6 floating point alignment exceptions", "answer": "{variables} floating point alignment exceptions"}
+{"query": "write buffer commit threshold............2", "answer": "write buffer commit threshold............{variables}"}
+{"query": "Running as background command", "answer": "Running as background command"}
+{"query": "ddr: activating redundant bit steering: rank=0 symbol=17", "answer": "ddr: activating redundant bit steering: rank={variables} symbol={variables}"}
+{"query": "memory and bus summary...........................0", "answer": "memory and bus summary...........................{variables}"}
+{"query": "floating point instr. enabled.....1", "answer": "floating point instr. enabled.....{variables}"}
+{"query": "Ido chip status changed: FF:F2:9F:16:E7:14:00:0D:60:E9:18:EB ip=10.1.1.75 v=13 t=4 status=M Fri Jun 17 07:25:00 PDT 2005", "answer": "Ido chip status changed: {variables} ip={variables} v={variables} t={variables} status={variables} {variables}"}
+{"query": "EndServiceAction 224 performed upon R36-M1-NE by root", "answer": "EndServiceAction {variables} performed upon {variables} by {variables}"}
+{"query": "disable write lines 2:4..................0", "answer": "disable write lines {variables}..................{variables}"}

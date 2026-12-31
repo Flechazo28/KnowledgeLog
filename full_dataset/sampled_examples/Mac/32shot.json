@@ -1,0 +1,32 @@
+{"query": "network changed: v4(en0!:10.105.163.202) DNS+ Proxy+ SMB", "answer": "network changed: {variables} DNS+ Proxy+ SMB"}
+{"query": "<<<< FigByteStream >>>> FigByteStreamStatsLogOneRead: ByteStream read of 414 bytes @ 547672 took 1.216193 secs. to complete, 2 reads >= 1 sec.", "answer": "<<<< FigByteStream >>>> FigByteStreamStatsLogOneRead: ByteStream read of {variables} bytes @ {variables} took {variables} secs. to complete, {variables} reads >= {variables} sec."}
+{"query": "en0: Supported channels 1 2 3 4 5 6 7 8 9 10 11 12 13 36 40 44 48 52 56 60 64 100 104 108 112 116 120 124 128 132 136 140 144 149 153 157 161", "answer": "{variables}: Supported channels {variables}"}
+{"query": "device_generate_lock_screen_screenshot: authw 0x7fa823c89600(2000)[0, 0, 1440, 900] shield 0x7fa8258cac00(2001), dev [1440,900]", "answer": "device_generate_lock_screen_screenshot: authw {variables}({variables})[{variables}, {variables}, {variables}, {variables}] shield {variables}({variables}), dev [{variables},{variables}]"}
+{"query": "hostControllerOnline - Number of Paired devices = 1, List of Paired devices = (", "answer": "hostControllerOnline - Number of Paired devices = {variables}, List of Paired devices = ("}
+{"query": "Triggering diganostics messages cleanup", "answer": "Triggering diganostics messages cleanup"}
+{"query": "Session 101741 created", "answer": "Session {variables} created"}
+{"query": "2017-07-01 19:46:27.306 ksfetch[31704/0x7fff79824000] [lvl=2] KSHelperReceiveAllData() KSHelperTool read 1989 bytes from stdin.", "answer": "{variables} {variables} ksfetch[{variables}] [lvl={variables}] KSHelperReceiveAllData() KSHelperTool read {variables} bytes from stdin."}
+{"query": "Error: [AppleBluetoothHIDDeviceGen2][_setEventService:]Couldn't copy BD_ADDR", "answer": "Error: [{variables}][{variables}]Couldn't copy BD_ADDR"}
+{"query": "button report: 0x8002be0", "answer": "button report: {variables}"}
+{"query": "SpotlightNetHelp(352) deny ipc-posix-shm-read-data CFPBS:186A7:", "answer": "SpotlightNetHelp({variables}) deny ipc-posix-shm-read-data {variables}:"}
+{"query": "tcp_connection_destination_perform_socket_connect 19068 connectx to 183.57.48.75:80@0 failed: [50] Network is down", "answer": "tcp_connection_destination_perform_socket_connect {variables} connectx to {variables} failed: [{variables}] Network is down"}
+{"query": "com.apple.EscrowSecurityAlert.daily: scheduler_evaluate_activity told me to run this job; however, but the start time isn't for 12868 seconds. Ignoring.", "answer": "{variables}: scheduler_evaluate_activity told me to run this job; however, but the start time isn't for {variables} seconds. Ignoring."}
+{"query": "DB Path: /Users/xpc/Library/Containers/com.tencent.qq/Data/Documents/contents/916639562/QQ.db", "answer": "DB Path: {variables}"}
+{"query": "2017-07-02 15:46:40.537 ksfetch[32433/0x7fff79824000] [lvl=2] main() Setting up download file handles...", "answer": "{variables} {variables} ksfetch[{variables}] [lvl={variables}] main() Setting up download file handles..."}
+{"query": "Wake reason: EC.LidClose (Maintenance)", "answer": "Wake reason: {variables}"}
+{"query": "IOBluetoothUSBDFU::probe", "answer": "IOBluetoothUSBDFU::probe"}
+{"query": "tcp_connection_destination_handle_tls_close_notify 18 closing socket due to TLS CLOSE_NOTIFY alert", "answer": "tcp_connection_destination_handle_tls_close_notify {variables} closing socket due to TLS CLOSE_NOTIFY alert"}
+{"query": "ARPT: 627191.732111: wl0: setup_keepalive: Local IP: 10.105.160.95", "answer": "ARPT: {variables}: {variables}: setup_keepalive: Local IP: {variables}"}
+{"query": "Removed expired problem report: file:///Library/Logs/DiagnosticReports/vmware-vmx_2017-06-01-182454_authorMacBook-Pro.wakeups_resource.diag", "answer": "Removed expired problem report: {variables}"}
+{"query": "IO80211AWDLPeerManager::setAwdlOperatingMode Setting the AWDL operation mode from SUSPENDED to AUTO", "answer": "IO80211AWDLPeerManager::setAwdlOperatingMode Setting the AWDL operation mode from {variables} to {variables}"}
+{"query": "hibernate_rebuild completed - took 10042450943429 msecs", "answer": "hibernate_rebuild completed - took {variables} msecs"}
+{"query": "Actually performing action comment for 22589429328", "answer": "Actually performing action comment for {variables}"}
+{"query": "Previous sleep cause: 5", "answer": "Previous sleep cause: {variables}"}
+{"query": "ARPT: 640440.758104: AirPort_Brcm43xx::powerChange: System Sleep", "answer": "ARPT: {variables}: AirPort_Brcm43xx::powerChange: System Sleep"}
+{"query": "2017-07-01 19:46:26.463 GoogleSoftwareUpdateAgent[31702/0x7000002a0000] [lvl=2] -[KSUpdateEngine(PrivateMethods) updateFinish] KSUpdateEngine update processing complete.", "answer": "{variables} {variables} GoogleSoftwareUpdateAgent[{variables}] [lvl={variables}] -[KSUpdateEngine(PrivateMethods) updateFinish] KSUpdateEngine update processing complete."}
+{"query": "Connecting to Dropbox on 'com.getdropbox.dropbox.garcon.cafe_501'", "answer": "Connecting to Dropbox on '{variables}'"}
+{"query": "CoreAnimation: warning, deleted thread with uncommitted CATransaction; set CA_DEBUG_TRANSACTIONS=1 in environment to log backtraces.", "answer": "CoreAnimation: warning, deleted thread with uncommitted CATransaction; set CA_DEBUG_TRANSACTIONS={variables} in environment to log backtraces."}
+{"query": "[QL] After retry, preview was from a different type for <QLPreview 0x7fbd57d7c1b0 131963 file:///Users/xpc/Desktop/%E6%96%87%E6%A1%A36.docx>", "answer": "[QL] After retry, preview was from a different type for <QLPreview {variables}"}
+{"query": "SOSAccountThisDeviceCanSyncWithCircle sync with device failure: Error Domain=com.apple.security.sos.error Code=1035 \"Account identity not set\" UserInfo={NSDescription=Account identity not set}", "answer": "SOSAccountThisDeviceCanSyncWithCircle sync with device failure: Error Domain={variables} Code={variables} {variables}\" UserInfo={NSDescription={variables}}"}
+{"query": "<IMMacNotificationCenterManager: 0x7ff1b2d17980>: DND Enabled: YES", "answer": "<IMMacNotificationCenterManager: {variables}: DND Enabled: {variables}"}
+{"query": "Cleaning up expired diagnostic messages database at path: /var/log/DiagnosticMessages/2017.06.03.asl", "answer": "Cleaning up expired diagnostic messages database at path: {variables}"}

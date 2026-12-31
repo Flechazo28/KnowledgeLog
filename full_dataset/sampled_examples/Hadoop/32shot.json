@@ -1,0 +1,32 @@
+{"query": "Recalculating schedule, headroom=<memory:1024, vCores:-34>", "answer": "Recalculating schedule, headroom=<memory:{variables}, vCores:{variables}"}
+{"query": "Could not delete hdfs://msra-sa-41:9000/out/out3/_temporary/1/_temporary/attempt_1445175094696_0002_m_000002_0", "answer": "Could not delete {variables}"}
+{"query": "Task: attempt_1445144423722_0020_m_000001_0 - exited : java.net.NoRouteToHostException: No Route to Host from MININT-FNANLI5/127.0.0.1 to msra-sa-41:9000 failed on socket timeout exception: java.net.NoRouteToHostException: No route to host: no further information; For more details see: http://wiki.apache.org/hadoop/NoRouteToHost", "answer": "Task: {variables} - exited : java.net.NoRouteToHostException: No Route to Host from {variables} to {variables} failed on socket timeout exception: java.net.NoRouteToHostException: No route to host: no further information; For more details see: {variables}"}
+{"query": "completedMapPercent 0.1 totalResourceLimit:<memory:7168, vCores:-13> finalMapResourceLimit:<memory:6452, vCores:-12> finalReduceResourceLimit:<memory:716, vCores:-1> netScheduledMapResource:<memory:9216, vCores:9> netScheduledReduceResource:<memory:0, vCores:0>", "answer": "completedMapPercent {variables} totalResourceLimit:<memory:{variables}, vCores:{variables} finalMapResourceLimit:<memory:{variables}, vCores:{variables} finalReduceResourceLimit:<memory:{variables}, vCores:{variables} netScheduledMapResource:<memory:{variables}, vCores:{variables} netScheduledReduceResource:<memory:{variables}, vCores:{variables}"}
+{"query": "Read completed tasks from history 9", "answer": "Read completed tasks from history {variables}"}
+{"query": "Assigning MSRA-SA-39.fareast.corp.microsoft.com:13562 with 1 to fetcher#5", "answer": "Assigning {variables} with {variables} to {variables}"}
+{"query": "Could not contact RM after 360000 milliseconds.", "answer": "Could not contact RM after {variables} milliseconds."}
+{"query": "Putting shuffle token in serviceData", "answer": "Putting shuffle token in serviceData"}
+{"query": "MapTask metrics system started", "answer": "{variables} metrics system started"}
+{"query": "attempt_1445062781478_0018_r_000000_1000 Thread started: EventFetcher for fetching Map Completion Events", "answer": "{variables} Thread started: EventFetcher for fetching Map Completion Events"}
+{"query": "DefaultSpeculator.addSpeculativeAttempt -- we are speculating task_1445062781478_0017_m_000005", "answer": "DefaultSpeculator.addSpeculativeAttempt -- we are speculating {variables}"}
+{"query": "Retrying connect to server: minint-fnanli5.fareast.corp.microsoft.com/10.86.169.121:62270. Already tried 17 time(s); maxRetries=45", "answer": "Retrying connect to server: {variables}. Already tried {variables} time(s); maxRetries={variables}"}
+{"query": "Previous history file is at hdfs://msra-sa-41:9000/tmp/hadoop-yarn/staging/msrabi/.staging/job_1445087491445_0002/job_1445087491445_0002_1.jhist", "answer": "Previous history file is at {variables}"}
+{"query": "Failed to renew lease for [DFSClient_NONMAPREDUCE_1537864556_1] for 359 seconds. Will retry shortly ...", "answer": "Failed to renew lease for {variables} for {variables} seconds. Will retry shortly ..."}
+{"query": "Merging 13 files, 2831866878 bytes from disk", "answer": "Merging {variables} files, {variables} bytes from disk"}
+{"query": "ReduceTask metrics system shutdown complete.", "answer": "{variables} metrics system shutdown complete."}
+{"query": "session.id is deprecated. Instead, use dfs.metrics.session-id", "answer": "{variables} is deprecated. Instead, use {variables}"}
+{"query": "blacklistDisablePercent is 33", "answer": "blacklistDisablePercent is {variables}"}
+{"query": "History url is http://MSRA-SA-41.fareast.corp.microsoft.com:19888/jobhistory/job/job_1445087491445_0005", "answer": "History url is {variables}"}
+{"query": "Exception running child : java.net.NoRouteToHostException: No Route to Host from MININT-FNANLI5/127.0.0.1 to msra-sa-41:9000 failed on socket timeout exception: java.net.NoRouteToHostException: No route to host: no further information; For more details see: http://wiki.apache.org/hadoop/NoRouteToHost", "answer": "Exception running child : java.net.NoRouteToHostException: No Route to Host from {variables} to {variables} failed on socket timeout exception: java.net.NoRouteToHostException: No route to host: no further information; For more details see: {variables}"}
+{"query": "Not uberizing job_1445175094696_0005 because: not enabled; too many maps; too much input;", "answer": "Not uberizing {variables} because: not enabled; too many maps; too much input;"}
+{"query": "The job-jar file on the remote FS is hdfs://msra-sa-41:9000/tmp/hadoop-yarn/staging/msrabi/.staging/job_1445087491445_0005/job.jar", "answer": "The job-jar file on the remote FS is {variables}"}
+{"query": "TaskAttempt killed because it ran on unusable node MININT-FNANLI5.fareast.corp.microsoft.com:55629. AttemptId:attempt_1445087491445_0002_m_000006_1", "answer": "TaskAttempt killed because it ran on unusable node {variables}. AttemptId:{variables}"}
+{"query": "Task succeeded with attempt attempt_1445062781478_0018_m_000009_0", "answer": "Task succeeded with attempt {variables}"}
+{"query": "Progress of TaskAttempt attempt_1445144423722_0020_m_000000_0 is : 0.10635664", "answer": "Progress of TaskAttempt {variables} is : {variables}"}
+{"query": "Using ResourceCalculatorProcessTree : org.apache.hadoop.yarn.util.WindowsBasedProcessTree@27872a2e", "answer": "Using ResourceCalculatorProcessTree : {variables}"}
+{"query": "The job-conf file on the remote FS is /tmp/hadoop-yarn/staging/msrabi/.staging/job_1445087491445_0002/job.xml", "answer": "The job-conf file on the remote FS is {variables}"}
+{"query": "Reduce slow start threshold reached. Scheduling reduces.", "answer": "Reduce slow start threshold reached. Scheduling reduces."}
+{"query": "ReduceTask metrics system started", "answer": "{variables} metrics system started"}
+{"query": "bufstart = 0; bufvoid = 104857600", "answer": "bufstart = {variables}; bufvoid = {variables}"}
+{"query": "Error writing History Event: org.apache.hadoop.mapreduce.jobhistory.TaskAttemptUnsuccessfulCompletionEvent@7317849d", "answer": "Error writing History Event: {variables}"}
+{"query": "1 failures on node MININT-FNANLI5.fareast.corp.microsoft.com", "answer": "{variables} failures on node {variables}"}

@@ -1,0 +1,8 @@
+{"query": "New election. My id = 1, proposed zxid=0x0", "answer": "New election. My id = {variables}, proposed {variables}"}
+{"query": "Getting a diff from the leader 0x0", "answer": "Getting a diff from the leader {variables}"}
+{"query": "Server environment:user.name=zookeeper", "answer": "Server environment:user.name={variables}"}
+{"query": "Server environment:java.vendor=Oracle Corporation", "answer": "Server environment:java.vendor={variables}"}
+{"query": "Connection broken for id 188978561024, my id = 1, error =", "answer": "Connection broken for id {variables}, my id = {variables}, error ={variables}"}
+{"query": "minSessionTimeout set to -1", "answer": "minSessionTimeout set to {variables}"}
+{"query": "Server environment:user.dir=/", "answer": "Server environment:user.dir={variables}"}
+{"query": "FOLLOWING", "answer": "FOLLOWING"}

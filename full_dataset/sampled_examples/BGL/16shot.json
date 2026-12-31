@@ -1,0 +1,16 @@
+{"query": "max number of outstanding prefetches.....7", "answer": "max number of outstanding prefetches.....{variables}"}
+{"query": "job 20251 timed out. Block freed.", "answer": "job {variables} timed out. Block freed."}
+{"query": "program interrupt: privileged instruction...0", "answer": "program interrupt: privileged instruction...{variables}"}
+{"query": "1 tree receiver 2 in re-synch state event(s) (dcr 0x019a) detected", "answer": "{variables} tree receiver {variables} in re-synch state event(s) (dcr {variables}) detected"}
+{"query": "memory manager address error.....................0", "answer": "memory manager address error.....................{variables}"}
+{"query": "machine check interrupt (bit=0x06): L3 major internal error", "answer": "machine check interrupt (bit={variables}): L3 major internal error"}
+{"query": "command manager unit summary.....................0", "answer": "command manager unit summary.....................{variables}"}
+{"query": "EndServiceAction 223 performed upon R02-M1-N1 by root", "answer": "EndServiceAction {variables} performed upon {variables} by {variables}"}
+{"query": "total of 1 ddr error(s) detected and corrected", "answer": "total of {variables} ddr error(s) detected and corrected"}
+{"query": "1 ddr errors(s) detected and corrected on rank 0, symbol 14, bit 7", "answer": "{variables} ddr errors(s) detected and corrected on rank {variables}, symbol {variables} bit {variables}"}
+{"query": "memory manager refresh counter timeout...........0", "answer": "memory manager refresh counter timeout...........{variables}"}
+{"query": "lr:00004ed0 cr:28244842 xer:20000002 ctr:00086000", "answer": "lr:{variables} cr:{variables} xer:{variables} ctr:{variables}"}
+{"query": "chip select...........0", "answer": "chip select...........{variables}"}
+{"query": "ciod: Error loading /home/spelce1/SPPM_VERIFY/sppm/run/sppm: program image too big, 746264160 > 534511616", "answer": "ciod: Error loading {variables}: program image too big, {variables} > {variables}"}
+{"query": "rts panic! - stopping execution", "answer": "rts panic! - stopping execution"}
+{"query": "suppressing further interrupts of same type", "answer": "suppressing further interrupts of same type"}

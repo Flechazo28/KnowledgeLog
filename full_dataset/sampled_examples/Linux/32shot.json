@@ -1,0 +1,32 @@
+{"query": "Memory: 125312k/129720k available (1540k kernel code, 3860k reserved, 599k data, 144k init, 0k highmem)", "answer": "Memory: {variables} available ({variables} kernel code, {variables} reserved, {variables} data, {variables} init, {variables} highmem)"}
+{"query": "Bluetooth: RFCOMM socket layer initialized", "answer": "Bluetooth: RFCOMM socket layer initialized"}
+{"query": "cupsd shutdown succeeded", "answer": "{variables} shutdown succeeded"}
+{"query": "agpgart: Detected an Intel i810 E Chipset.", "answer": "agpgart: Detected an {variables} Chipset."}
+{"query": "privoxy startup succeeded", "answer": "{variables} startup succeeded"}
+{"query": "*** info [client.c(137)]:", "answer": "*** info [client.c({variables})]:"}
+{"query": "md: Autodetecting RAID arrays.", "answer": "md: Autodetecting RAID arrays."}
+{"query": "session closed for user root", "answer": "session closed for user {variables}"}
+{"query": "atd startup succeeded", "answer": "{variables} startup succeeded"}
+{"query": "User unknown timed out after 900 seconds at Wed Sep 14 22:05:47 2005", "answer": "User {variables} timed out after {variables} seconds at {variables}"}
+{"query": "connection from 68.143.90.52 (iis.willowtec.com) at Tue Aug 16 03:59:58 2005", "answer": "connection from {variables} ({variables}) at {variables}"}
+{"query": "xfs startup succeeded", "answer": "{variables} startup succeeded"}
+{"query": "cupsd startup succeeded", "answer": "{variables} startup succeeded"}
+{"query": "using 1 CPU", "answer": "using {variables} CPU"}
+{"query": "session opened for user news by (uid=0)", "answer": "session opened for user {variables} by {variables}"}
+{"query": "parport0: irq 7 detected", "answer": "parport0: irq {variables} detected"}
+{"query": "Capability LSM initialized", "answer": "Capability LSM initialized"}
+{"query": "BIOS-e820: 00000000ffb00000 - 0000000100000000 (reserved)", "answer": "BIOS-e820: {variables} - {variables} (reserved)"}
+{"query": "xinetd startup succeeded", "answer": "{variables} startup succeeded"}
+{"query": "input: ImPS/2 Logitech Wheel Mouse on isa0060/serio1", "answer": "input: {variables} on {variables}"}
+{"query": "CPU 0 irqstacks, hard=02345000 soft=02344000", "answer": "CPU {variables} irqstacks, hard={variables} soft={variables}"}
+{"query": "RAMDISK: Compressed image found at block 0", "answer": "RAMDISK: Compressed image found at block {variables}"}
+{"query": "SELinux: Disabled at runtime.", "answer": "SELinux: Disabled at runtime."}
+{"query": "session opened for user root by (uid=0)", "answer": "session opened for user {variables} by {variables}"}
+{"query": "Transparent bridge - 0000:00:1e.0", "answer": "Transparent bridge - {variables}"}
+{"query": "smartd has fork()ed into background mode. New PID=1757.", "answer": "smartd has fork()ed into background mode. New PID={variables}."}
+{"query": "hda: 29336832 sectors (15020 MB) w/1916KiB Cache, CHS=29104/16/63, UDMA(66)", "answer": "hda: {variables} sectors ({variables} MB) w/{variables} Cache, CHS={variables}, UDMA({variables})"}
+{"query": "named startup succeeded", "answer": "{variables} startup succeeded"}
+{"query": "hcid startup succeeded", "answer": "{variables} startup succeeded"}
+{"query": "Using tsc for high-res timesource", "answer": "Using tsc for high-res timesource"}
+{"query": "zapping low mappings.", "answer": "zapping low mappings."}
+{"query": "mice: PS/2 mouse device common for all mice", "answer": "mice: {variables} mouse device common for all mice"}

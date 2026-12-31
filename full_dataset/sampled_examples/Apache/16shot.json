@@ -1,0 +1,16 @@
+{"query": "[client 64.52.118.162] Directory index forbidden by rule: /var/www/html/", "answer": "[client {variables}] Directory index forbidden by rule: {variables}"}
+{"query": "LDAP: Built with OpenLDAP LDAP SDK", "answer": "LDAP: Built with OpenLDAP LDAP SDK"}
+{"query": "jk2_init() Can't find child 3678 in scoreboard", "answer": "jk2_init() Can't find child {variables} in scoreboard"}
+{"query": "LDAP: SSL support unavailable", "answer": "LDAP: SSL support unavailable"}
+{"query": "jk2_init() Found child 32012 in scoreboard slot 11", "answer": "jk2_init() Found child {variables} in scoreboard slot {variables}"}
+{"query": "env.createBean2(): Factory error creating channel.jni:jni ( channel.jni, jni)", "answer": "env.createBean2(): Factory error creating {variables} ({variables}, {variables})"}
+{"query": "mod_jk child workerEnv in error state 6", "answer": "mod_jk child workerEnv in error state {variables}"}
+{"query": "Digest: generating secret for digest authentication ...", "answer": "Digest: generating secret for digest authentication ..."}
+{"query": "mod_jk2 Shutting down", "answer": "mod_jk2 Shutting down"}
+{"query": "Digest: done", "answer": "Digest: done"}
+{"query": "env.createBean2(): Factory error creating worker.jni:onShutdown ( worker.jni, onShutdown)", "answer": "env.createBean2(): Factory error creating {variables} ({variables}, {variables})"}
+{"query": "workerEnv.init() ok /etc/httpd/conf/workers2.properties", "answer": "workerEnv.init() ok {variables}"}
+{"query": "config.update(): Can't create vm:", "answer": "config.update(): Can't create {variables}"}
+{"query": "[client 221.251.194.26] File does not exist: /var/www/html/sumthin", "answer": "[client {variables}] File does not exist: {variables}"}
+{"query": "[client 217.12.49.10] request failed: error reading the headers", "answer": "[client {variables}] request failed: error reading the headers"}
+{"query": "child process 29767 still did not exit, sending a SIGTERM", "answer": "child process {variables} still did not exit, sending a SIGTERM"}

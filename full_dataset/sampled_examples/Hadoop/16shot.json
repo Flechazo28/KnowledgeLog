@@ -1,0 +1,16 @@
+{"query": "Diagnostics report from attempt_1445144423722_0020_m_000008_0: cleanup failed for container container_1445144423722_0020_01_000010 : java.lang.IllegalArgumentException: java.net.UnknownHostException: MSRA-SA-39.fareast.corp.microsoft.com", "answer": "Diagnostics report from {variables}: cleanup failed for container {variables} : java.lang.IllegalArgumentException: java.net.UnknownHostException: {variables}"}
+{"query": "MRAppMaster metrics system started", "answer": "{variables} metrics system started"}
+{"query": "Slow ReadProcessor read fields took 65020ms (threshold=30000ms); ack: seqno: -2 status: SUCCESS status: ERROR downstreamAckTimeNanos: 0, targets: [10.86.169.121:50010, 10.190.173.170:50010]", "answer": "Slow ReadProcessor read fields took {variables} (threshold={variables}); ack: seqno: {variables} status: {variables} status: {variables} downstreamAckTimeNanos: {variables}, targets: [{variables}, {variables}]"}
+{"query": "Abandoning BP-1347369012-10.190.173.170-1444972147527:blk_1073742515_1710", "answer": "Abandoning {variables}"}
+{"query": "Previous history file is at hdfs://msra-sa-41:9000/tmp/hadoop-yarn/staging/msrabi/.staging/job_1445062781478_0018/job_1445062781478_0018_1.jhist", "answer": "Previous history file is at {variables}"}
+{"query": "blacklistDisablePercent is 33", "answer": "blacklistDisablePercent is {variables}"}
+{"query": "MSRA-SA-41.fareast.corp.microsoft.com:13562 freed by fetcher#2 in 2902ms", "answer": "{variables} freed by fetcher#{variables} in {variables}"}
+{"query": "Exception in getting events", "answer": "Exception in getting events"}
+{"query": "Not uberizing job_1445087491445_0002 because: not enabled; too many maps; too much input;", "answer": "Not uberizing {variables} because: not enabled; too many maps; too much input;"}
+{"query": "Started HttpServer2$SelectChannelConnectorWithSafeStartup@0.0.0.0:61652", "answer": "Started {variables}"}
+{"query": "Web app /mapreduce started at 61652", "answer": "Web app {variables} started at {variables}"}
+{"query": "Adding #0 tokens and #1 secret keys for NM use for launching container", "answer": "Adding {variables} tokens and {variables} secret keys for NM use for launching container"}
+{"query": "DFS chooseDataNode: got # 1 IOException, will wait for 723.7852941897946 msec.", "answer": "DFS chooseDataNode: got # {variables} IOException, will wait for {variables} msec."}
+{"query": "Added filter AM_PROXY_FILTER (class=org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter) to context mapreduce", "answer": "Added filter {variables} (class={variables}) to context {variables}"}
+{"query": "DefaultSpeculator.addSpeculativeAttempt -- we are speculating task_1445062781478_0016_m_000000", "answer": "DefaultSpeculator.addSpeculativeAttempt -- we are speculating {variables}"}
+{"query": "Assigned container container_1445144423722_0020_01_000010 to attempt_1445144423722_0020_m_000008_0", "answer": "Assigned container {variables} to {variables}"}
